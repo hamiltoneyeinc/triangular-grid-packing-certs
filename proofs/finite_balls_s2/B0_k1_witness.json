@@ -1,0 +1,13 @@
+{
+  "radius": 0,
+  "vertices": 1,
+  "k": 1,
+  "verify": "INDEPENDENTLY_VERIFIED (|V|=1, k=1, same_color_pairs=0)",
+  "coloring": [
+    [
+      0,
+      0,
+      1
+    ]
+  ]
+}

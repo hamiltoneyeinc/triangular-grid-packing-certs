@@ -1,0 +1,9 @@
+# SHA-256 Manifest — Zenodo Monolithic Binary LRAT Proofs (contents of monolithic_blrat_proofs.tar)
+# Verify unpacked proofs via: sha256sum -c /path/to/proofs/ZENODO_MONOLITHIC.sha256
+# Or stream & replay directly from monolithic_blrat_proofs.tar via:
+#   python3 verify_all.py --cake-lpr /path/to/cake_lpr --full --monolithic-dir /path/to/zenodo_tars_dir
+ca441327c8e02e7195c470dec5dee32ecd30ce178d984e6ee2c63d175284f36d  cert_B7_k11_pin6_tri.blrat
+7ecbd35bfcb7daa5da854c4fcab1a86f3362dd4de7c2e351bf65802e7a5ab666  finite_balls_s2/B3_k7_pure_direct.blrat
+67bc122daba754eb0459a46afe4ed2ccc275f4beb1942a2e8a8e27a6c26345ea  finite_balls_s2/B4_k8_pure_direct.blrat
+e796b1d9a057f518b9f2e3f48c8f40a7f1496d7bb16161a4bceca36f3ce9d008  finite_balls_s2/B5_k9_triharness.blrat
+87b13d72f1cef781cafaf4b189cfe013a9fd73efc3c969731d35b41242c42c9c  finite_balls_s2/B6_k10_triharness.blrat

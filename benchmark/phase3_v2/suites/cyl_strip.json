@@ -1,0 +1,16 @@
+{
+  "family": "cyl_strip",
+  "soundness": [
+    {"label": "s_6x3_k6", "params": {"rows": 6, "cols": 3}, "k": 6, "expected": "UNSAT"},
+    {"label": "s_6x4_k7", "params": {"rows": 6, "cols": 4}, "k": 7, "expected": "UNSAT"},
+    {"label": "s_6x3_k8", "params": {"rows": 6, "cols": 3}, "k": 8, "expected": "SAT"},
+    {"label": "s_6x4_k8", "params": {"rows": 6, "cols": 4}, "k": 8, "expected": "SAT"}
+  ],
+  "heldout": [
+    {"label": "h_8x5_k8",  "params": {"rows": 8,  "cols": 5}, "k": 8, "timeout_s": 30},
+    {"label": "h_8x6_k8",  "params": {"rows": 8,  "cols": 6}, "k": 8, "timeout_s": 30},
+    {"label": "h_8x6_k9",  "params": {"rows": 8,  "cols": 6}, "k": 9, "timeout_s": 30},
+    {"label": "h_10x6_k9", "params": {"rows": 10, "cols": 6}, "k": 9, "timeout_s": 30},
+    {"label": "h_10x7_k9", "params": {"rows": 10, "cols": 7}, "k": 9, "timeout_s": 30}
+  ]
+}

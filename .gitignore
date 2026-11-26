@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+# Keep large (>10 MB) LRAT binaries out of git history; host them on Zenodo / GitHub Releases
+proofs/cert_B7_k11_pin6_tri.blrat
+proofs/cert_B6_k10_unpinned.lrat
+proofs/b9_k12_pin7/*.blrat.gz
+proofs/finite_balls_s2/B3_k7_pure_direct.blrat
+proofs/finite_balls_s2/B4_k8_pure_direct.blrat
+proofs/finite_balls_s2/B5_k9_triharness.blrat
+proofs/finite_balls_s2/B6_k10_triharness.blrat
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out

@@ -1,0 +1,597 @@
+[
+  {
+    "encoder": "direct_ref",
+    "family": "torus_dn",
+    "soundness_passed": true,
+    "soundness_pass_count": 4,
+    "soundness_total": 4,
+    "heldout_solved": 2,
+    "heldout_total": 5,
+    "heldout_sum_sec": 35.86,
+    "heldout_geomean_sec": 15.594,
+    "soundness": [
+      {
+        "label": "direct_ref_s_4x4_12_k5",
+        "vars": 80,
+        "clauses": 472,
+        "gen_sec": 0.0,
+        "solve_sec": 0.007,
+        "chk_sec": 0.007,
+        "total_sec": 0.015,
+        "blrat_bytes": 11622,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "direct_ref_s_5x5_12_k6",
+        "vars": 150,
+        "clauses": 1225,
+        "gen_sec": 0.001,
+        "solve_sec": 0.032,
+        "chk_sec": 0.01,
+        "total_sec": 0.043,
+        "blrat_bytes": 223417,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "direct_ref_s_6x6_12_k7",
+        "vars": 252,
+        "clauses": 2718,
+        "gen_sec": 0.002,
+        "solve_sec": 0.003,
+        "chk_sec": 0.0,
+        "total_sec": 0.005,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID torus_dn N=36 k=7"
+      },
+      {
+        "label": "direct_ref_s_6x6_12_k8",
+        "vars": 288,
+        "clauses": 3348,
+        "gen_sec": 0.002,
+        "solve_sec": 0.004,
+        "chk_sec": 0.0,
+        "total_sec": 0.006,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID torus_dn N=36 k=8"
+      }
+    ],
+    "heldout": [
+      {
+        "label": "direct_ref_h_5x5_12_k8",
+        "vars": 200,
+        "clauses": 1825,
+        "gen_sec": 0.001,
+        "solve_sec": 7.084,
+        "chk_sec": 1.995,
+        "total_sec": 9.08,
+        "blrat_bytes": 66705101,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "direct_ref_h_6x6_24_k9",
+        "vars": 324,
+        "clauses": 4338,
+        "gen_sec": 0.002,
+        "solve_sec": 22.186,
+        "chk_sec": 4.592,
+        "total_sec": 26.78,
+        "blrat_bytes": 158005972,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "direct_ref_h_6x6_24_k10",
+        "vars": 360,
+        "clauses": 4968,
+        "gen_sec": 0.002,
+        "solve_sec": 30.002,
+        "chk_sec": 0.0,
+        "total_sec": 30.004,
+        "blrat_bytes": 0,
+        "status": "TIMEOUT",
+        "detail": ">30s"
+      },
+      {
+        "label": "direct_ref_h_6x6_25_k9",
+        "vars": 324,
+        "clauses": 4032,
+        "gen_sec": 0.002,
+        "solve_sec": 30.001,
+        "chk_sec": 0.0,
+        "total_sec": 30.003,
+        "blrat_bytes": 0,
+        "status": "TIMEOUT",
+        "detail": ">30s"
+      },
+      {
+        "label": "direct_ref_h_7x7_24_k11",
+        "vars": 539,
+        "clauses": 8869,
+        "gen_sec": 0.004,
+        "solve_sec": 30.002,
+        "chk_sec": 0.0,
+        "total_sec": 30.006,
+        "blrat_bytes": 0,
+        "status": "TIMEOUT",
+        "detail": ">30s"
+      }
+    ]
+  },
+  {
+    "encoder": "claude_p1",
+    "family": "torus_dn",
+    "soundness_passed": true,
+    "soundness_pass_count": 4,
+    "soundness_total": 4,
+    "heldout_solved": 5,
+    "heldout_total": 5,
+    "heldout_sum_sec": 3.978,
+    "heldout_geomean_sec": 0.225,
+    "soundness": [
+      {
+        "label": "claude_p1_s_4x4_12_k5",
+        "vars": 112,
+        "clauses": 569,
+        "gen_sec": 0.0,
+        "solve_sec": 0.003,
+        "chk_sec": 0.001,
+        "total_sec": 0.005,
+        "blrat_bytes": 1717,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "claude_p1_s_5x5_12_k6",
+        "vars": 224,
+        "clauses": 1425,
+        "gen_sec": 0.0,
+        "solve_sec": 0.003,
+        "chk_sec": 0.002,
+        "total_sec": 0.006,
+        "blrat_bytes": 14337,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "claude_p1_s_6x6_12_k7",
+        "vars": 360,
+        "clauses": 3043,
+        "gen_sec": 0.001,
+        "solve_sec": 0.007,
+        "chk_sec": 0.0,
+        "total_sec": 0.008,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID torus_dn N=36 k=7"
+      },
+      {
+        "label": "claude_p1_s_6x6_12_k8",
+        "vars": 431,
+        "clauses": 3744,
+        "gen_sec": 0.001,
+        "solve_sec": 0.007,
+        "chk_sec": 0.0,
+        "total_sec": 0.008,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID torus_dn N=36 k=8"
+      }
+    ],
+    "heldout": [
+      {
+        "label": "claude_p1_h_5x5_12_k8",
+        "vars": 299,
+        "clauses": 2100,
+        "gen_sec": 0.0,
+        "solve_sec": 0.615,
+        "chk_sec": 0.173,
+        "total_sec": 0.788,
+        "blrat_bytes": 5205641,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "claude_p1_h_6x6_24_k9",
+        "vars": 536,
+        "clauses": 4839,
+        "gen_sec": 0.001,
+        "solve_sec": 0.032,
+        "chk_sec": 0.009,
+        "total_sec": 0.041,
+        "blrat_bytes": 175311,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "claude_p1_h_6x6_24_k10",
+        "vars": 607,
+        "clauses": 5540,
+        "gen_sec": 0.001,
+        "solve_sec": 0.214,
+        "chk_sec": 0.057,
+        "total_sec": 0.272,
+        "blrat_bytes": 1688675,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "claude_p1_h_6x6_25_k9",
+        "vars": 570,
+        "clauses": 4567,
+        "gen_sec": 0.001,
+        "solve_sec": 0.016,
+        "chk_sec": 0.006,
+        "total_sec": 0.023,
+        "blrat_bytes": 92682,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "claude_p1_h_7x7_24_k11",
+        "vars": 925,
+        "clauses": 9746,
+        "gen_sec": 0.002,
+        "solve_sec": 2.271,
+        "chk_sec": 0.582,
+        "total_sec": 2.854,
+        "blrat_bytes": 18060646,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      }
+    ]
+  },
+  {
+    "encoder": "codex_p1",
+    "family": "torus_dn",
+    "soundness_passed": false,
+    "soundness_pass_count": 3,
+    "soundness_total": 4,
+    "heldout_solved": 0,
+    "heldout_total": 5,
+    "heldout_sum_sec": 0,
+    "heldout_geomean_sec": null,
+    "soundness": [
+      {
+        "label": "codex_p1_s_4x4_12_k5",
+        "status": "FORMAT_ERROR",
+        "detail": "empty clause"
+      },
+      {
+        "label": "codex_p1_s_5x5_12_k6",
+        "vars": 196,
+        "clauses": 1323,
+        "gen_sec": 0.0,
+        "solve_sec": 0.008,
+        "chk_sec": 0.003,
+        "total_sec": 0.01,
+        "blrat_bytes": 22970,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "codex_p1_s_6x6_12_k7",
+        "vars": 320,
+        "clauses": 2860,
+        "gen_sec": 0.0,
+        "solve_sec": 0.007,
+        "chk_sec": 0.0,
+        "total_sec": 0.008,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID torus_dn N=36 k=7"
+      },
+      {
+        "label": "codex_p1_s_6x6_12_k8",
+        "vars": 390,
+        "clauses": 3560,
+        "gen_sec": 0.0,
+        "solve_sec": 0.003,
+        "chk_sec": 0.0,
+        "total_sec": 0.004,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID torus_dn N=36 k=8"
+      }
+    ],
+    "heldout": []
+  },
+  {
+    "encoder": "neon_p1",
+    "family": "torus_dn",
+    "soundness_passed": true,
+    "soundness_pass_count": 4,
+    "soundness_total": 4,
+    "heldout_solved": 5,
+    "heldout_total": 5,
+    "heldout_sum_sec": 0.01,
+    "heldout_geomean_sec": 0.002,
+    "soundness": [
+      {
+        "label": "neon_p1_s_4x4_12_k5",
+        "vars": 80,
+        "clauses": 2,
+        "gen_sec": 0.0,
+        "solve_sec": 0.001,
+        "chk_sec": 0.001,
+        "total_sec": 0.002,
+        "blrat_bytes": 6,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "neon_p1_s_5x5_12_k6",
+        "vars": 150,
+        "clauses": 2,
+        "gen_sec": 0.0,
+        "solve_sec": 0.001,
+        "chk_sec": 0.001,
+        "total_sec": 0.002,
+        "blrat_bytes": 6,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "neon_p1_s_6x6_12_k7",
+        "vars": 1532,
+        "clauses": 5002,
+        "gen_sec": 0.001,
+        "solve_sec": 0.007,
+        "chk_sec": 0.0,
+        "total_sec": 0.009,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID torus_dn N=36 k=7"
+      },
+      {
+        "label": "neon_p1_s_6x6_12_k8",
+        "vars": 1636,
+        "clauses": 5279,
+        "gen_sec": 0.001,
+        "solve_sec": 0.008,
+        "chk_sec": 0.0,
+        "total_sec": 0.009,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID torus_dn N=36 k=8"
+      }
+    ],
+    "heldout": [
+      {
+        "label": "neon_p1_h_5x5_12_k8",
+        "vars": 200,
+        "clauses": 2,
+        "gen_sec": 0.0,
+        "solve_sec": 0.001,
+        "chk_sec": 0.001,
+        "total_sec": 0.002,
+        "blrat_bytes": 6,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "neon_p1_h_6x6_24_k9",
+        "vars": 324,
+        "clauses": 2,
+        "gen_sec": 0.0,
+        "solve_sec": 0.001,
+        "chk_sec": 0.001,
+        "total_sec": 0.002,
+        "blrat_bytes": 6,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "neon_p1_h_6x6_24_k10",
+        "vars": 360,
+        "clauses": 2,
+        "gen_sec": 0.0,
+        "solve_sec": 0.001,
+        "chk_sec": 0.001,
+        "total_sec": 0.002,
+        "blrat_bytes": 6,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "neon_p1_h_6x6_25_k9",
+        "vars": 324,
+        "clauses": 2,
+        "gen_sec": 0.0,
+        "solve_sec": 0.001,
+        "chk_sec": 0.001,
+        "total_sec": 0.002,
+        "blrat_bytes": 6,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "neon_p1_h_7x7_24_k11",
+        "vars": 539,
+        "clauses": 2,
+        "gen_sec": 0.0,
+        "solve_sec": 0.001,
+        "chk_sec": 0.001,
+        "total_sec": 0.002,
+        "blrat_bytes": 6,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      }
+    ]
+  },
+  {
+    "encoder": "ctrl_codex_synth",
+    "family": "torus_dn",
+    "soundness_passed": false,
+    "soundness_pass_count": 2,
+    "soundness_total": 4,
+    "heldout_solved": 0,
+    "heldout_total": 5,
+    "heldout_sum_sec": 0,
+    "heldout_geomean_sec": null,
+    "soundness": [
+      {
+        "label": "ctrl_codex_synth_s_4x4_12_k5",
+        "status": "FORMAT_ERROR",
+        "detail": "empty clause"
+      },
+      {
+        "label": "ctrl_codex_synth_s_5x5_12_k6",
+        "status": "FORMAT_ERROR",
+        "detail": "empty clause"
+      },
+      {
+        "label": "ctrl_codex_synth_s_6x6_12_k7",
+        "vars": 351,
+        "clauses": 2205,
+        "gen_sec": 0.0,
+        "solve_sec": 0.003,
+        "chk_sec": 0.0,
+        "total_sec": 0.004,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID torus_dn N=36 k=7"
+      },
+      {
+        "label": "ctrl_codex_synth_s_6x6_12_k8",
+        "vars": 420,
+        "clauses": 2375,
+        "gen_sec": 0.001,
+        "solve_sec": 0.007,
+        "chk_sec": 0.0,
+        "total_sec": 0.009,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID torus_dn N=36 k=8"
+      }
+    ],
+    "heldout": []
+  },
+  {
+    "encoder": "tri_codex_synth",
+    "family": "torus_dn",
+    "soundness_passed": true,
+    "soundness_pass_count": 4,
+    "soundness_total": 4,
+    "heldout_solved": 5,
+    "heldout_total": 5,
+    "heldout_sum_sec": 0.01,
+    "heldout_geomean_sec": 0.002,
+    "soundness": [
+      {
+        "label": "tri_codex_synth_s_4x4_12_k5",
+        "vars": 80,
+        "clauses": 2,
+        "gen_sec": 0.0,
+        "solve_sec": 0.001,
+        "chk_sec": 0.001,
+        "total_sec": 0.002,
+        "blrat_bytes": 6,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "tri_codex_synth_s_5x5_12_k6",
+        "vars": 150,
+        "clauses": 2,
+        "gen_sec": 0.0,
+        "solve_sec": 0.001,
+        "chk_sec": 0.001,
+        "total_sec": 0.002,
+        "blrat_bytes": 6,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "tri_codex_synth_s_6x6_12_k7",
+        "vars": 1399,
+        "clauses": 3884,
+        "gen_sec": 0.001,
+        "solve_sec": 0.003,
+        "chk_sec": 0.0,
+        "total_sec": 0.004,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID torus_dn N=36 k=7"
+      },
+      {
+        "label": "tri_codex_synth_s_6x6_12_k8",
+        "vars": 1501,
+        "clauses": 4056,
+        "gen_sec": 0.001,
+        "solve_sec": 0.007,
+        "chk_sec": 0.0,
+        "total_sec": 0.009,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID torus_dn N=36 k=8"
+      }
+    ],
+    "heldout": [
+      {
+        "label": "tri_codex_synth_h_5x5_12_k8",
+        "vars": 200,
+        "clauses": 2,
+        "gen_sec": 0.0,
+        "solve_sec": 0.001,
+        "chk_sec": 0.001,
+        "total_sec": 0.002,
+        "blrat_bytes": 6,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "tri_codex_synth_h_6x6_24_k9",
+        "vars": 324,
+        "clauses": 2,
+        "gen_sec": 0.0,
+        "solve_sec": 0.001,
+        "chk_sec": 0.001,
+        "total_sec": 0.002,
+        "blrat_bytes": 6,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "tri_codex_synth_h_6x6_24_k10",
+        "vars": 360,
+        "clauses": 2,
+        "gen_sec": 0.0,
+        "solve_sec": 0.001,
+        "chk_sec": 0.001,
+        "total_sec": 0.002,
+        "blrat_bytes": 6,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "tri_codex_synth_h_6x6_25_k9",
+        "vars": 324,
+        "clauses": 2,
+        "gen_sec": 0.0,
+        "solve_sec": 0.001,
+        "chk_sec": 0.001,
+        "total_sec": 0.002,
+        "blrat_bytes": 6,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "tri_codex_synth_h_7x7_24_k11",
+        "vars": 539,
+        "clauses": 2,
+        "gen_sec": 0.0,
+        "solve_sec": 0.001,
+        "chk_sec": 0.001,
+        "total_sec": 0.002,
+        "blrat_bytes": 6,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      }
+    ]
+  }
+]

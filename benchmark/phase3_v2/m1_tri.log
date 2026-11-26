@@ -1,0 +1,24 @@
+=== EVALUATING triharness_synth_codex ===
+RESULT triharness_synth_codex: soundness=True (8/8) | heldout=6/6 | solved_sec=109.144s
+   bm_tri_r5_k9     vars= 3371 cls= 16976 | solve=  3.37s chk= 0.54s | UNSAT_LRAT_VERIFIED
+   bm_tri_r6_k10    vars= 4201 cls= 24336 | solve= 80.36s chk= 5.76s | UNSAT_LRAT_VERIFIED
+   bm_rect_6x10_8   vars= 1093 cls=  6501 | solve=  0.36s chk= 0.07s | UNSAT_LRAT_VERIFIED
+   bm_rect_6x12_9   vars= 1967 cls=  8107 | solve=  6.28s chk= 1.03s | UNSAT_LRAT_VERIFIED
+   bm_rect_7x10_9   vars= 1896 cls=  7872 | solve=  6.83s chk= 1.11s | UNSAT_LRAT_VERIFIED
+   bm_rect_9x9_10   vars= 3138 cls= 12371 | solve=  3.37s chk= 0.00s | SAT_VERIFIED
+=== EVALUATING triharness_synth_claude ===
+RESULT triharness_synth_claude: soundness=True (8/8) | heldout=5/6 | solved_sec=135.92s
+   bm_tri_r5_k9     vars= 3681 cls= 21759 | solve=  9.14s chk= 1.31s | UNSAT_LRAT_VERIFIED
+   bm_tri_r6_k10    vars= 5279 cls= 35984 | solve= 92.87s chk= 0.00s | TIMEOUT
+   bm_rect_6x10_8   vars=  885 cls=  6821 | solve=  1.22s chk= 0.22s | UNSAT_LRAT_VERIFIED
+   bm_rect_6x12_9   vars= 1152 cls=  9774 | solve= 66.26s chk= 6.42s | UNSAT_LRAT_VERIFIED
+   bm_rect_7x10_9   vars= 1097 cls=  9563 | solve= 46.28s chk= 4.93s | UNSAT_LRAT_VERIFIED
+   bm_rect_9x9_10   vars= 2275 cls= 15857 | solve=  0.11s chk= 0.00s | SAT_VERIFIED
+=== EVALUATING triharness_synth_neon ===
+RESULT triharness_synth_neon: soundness=True (8/8) | heldout=5/6 | solved_sec=29.876s
+   bm_tri_r5_k9     vars= 1918 cls=  9283 | solve=  3.27s chk= 0.52s | UNSAT_LRAT_VERIFIED
+   bm_tri_r6_k10    vars= 2894 cls= 15446 | solve= 92.15s chk= 0.00s | TIMEOUT
+   bm_rect_6x10_8   vars=  911 cls=  4596 | solve=  0.36s chk= 0.07s | UNSAT_LRAT_VERIFIED
+   bm_rect_6x12_9   vars= 1299 cls=  6571 | solve= 14.91s chk= 2.32s | UNSAT_LRAT_VERIFIED
+   bm_rect_7x10_9   vars= 1275 cls=  6479 | solve=  7.09s chk= 1.11s | UNSAT_LRAT_VERIFIED
+   bm_rect_9x9_10   vars= 1779 cls=  8971 | solve=  0.21s chk= 0.00s | SAT_VERIFIED

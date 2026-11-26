@@ -1,0 +1,361 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\usepackage[margin=1in]{geometry}
+\usepackage{microtype}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\newtheorem{corollary}{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\newcommand{\T}{\mathcal{T}}
+\newcommand{\Z}{\mathbb{Z}}
+
+\title{Improved Machine-Checked Bounds for $(2,3)$-Packing and $2$-Quasi-Packing Colorings of the Infinite Triangular Grid}
+
+\author{Christopher Hamilton\\
+\small Independent Researcher, Florida, USA\\
+\small \texttt{christopherhamiltonresearch@gmail.com}}
+
+\date{November 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+We establish three improved, machine-checked bounds and formal proof certificates for packing colorings of the infinite triangular grid $\T$.
+First, we tighten both sides of $14 \le \chi^{2,3}_\rho(\T) \le 24$ (Kor\v{z}e, Marku\v{s}, and Vesel, 2019) to $15 \le \chi^{2,3}_\rho(\T) \le 21$.
+For $\chi^{2,3}_\rho(\T) \ge 15$, five explicit tiles, a symmetry-breaking-free $294$-variable, $3{,}518$-clause SAT refutation (\texttt{24\,KB} binary LRAT checked by \texttt{cake\_lpr}), and exact rational double-counting give a contradiction on $B_{5403}^{\T}(0)$ without periodicity assumptions.
+For $\chi^{2,3}_\rho(\T) \le 21$, an explicit periodic coloring on $\T / (14\Z \times 28\Z)$ ($N = 392$, $\lambda_1 = 14 > s_{21} = 8$) passes two independent lift checkers across $22{,}236$ offsets.
+Second, for $2$-quasi-packing colorings ($S_2 = (1,1,2,3,4,\dots)$, where Grochowski and Junosza-Szaniawski proved $11 \le \chi_{S_2}(\T) \le 33$ and Han, Zheng, and Zhang reported uncertified SAT bounds $14 \le \chi_{S_2}(\T) \le 25$), we lower the upper bound by seven colors to $\chi_{S_2}(\T) \le 18$ via an explicit periodic coloring on $\T / (24\Z \times 48\Z)$ ($N = 1{,}152$, $\lambda_1 = 24 > s_{18} = 17$, checked across $53{,}652$ offsets), establishing $[13, 18]$ from our verified artifacts and $[14, 18]$ with Han, Zheng, and Zhang's reported lower bound.
+We also provide an independent \texttt{cake\_lpr}-verified $164$-leaf cube-and-conquer proof of $\chi_{S_2}(\T) \ge 13$ (plus a \texttt{71\,KB} cover proof) and prove soundness of the $\Phi$-minimizing $D_6 \times \Z_2$ encoding.
+Third, we certify the exact finite-ball sequence $\chi_{S_2}(B_r^{\T}(0)) = 1, 3, 6, 8, 9, 10, 11, 12$ for $r = 0, \dots, 7$ ($B_7$ via a $37$-leaf \texttt{cake\_lpr} proof and \texttt{17.4\,KB} cover).
+All generators, formulas, witnesses, proofs, and a verifier accompany this paper.
+\end{abstract}
+
+% ============================================================================
+\section{Introduction}
+% ============================================================================
+
+Let $G = (V, E)$ be a graph and let $S = (s_1, s_2, \dots)$ be a non-decreasing sequence of positive integers.
+An \emph{$S$-packing coloring} of $G$ is a mapping $c : V \to \{1, \dots, k\}$ such that for every pair of distinct vertices $u \neq v$,
+\[
+c(u) = c(v) = i \implies d_G(u, v) > s_i.
+\]
+The \emph{$S$-packing chromatic number} $\chi_S(G)$ is the smallest $k$ for which such a coloring exists (or $\infty$ if none exists)~\cite{Goddard2008,Bresar2020}.
+
+For the classical sequence $S = (1, 2, 3, \dots)$, Finbow and Rall proved that the infinite triangular grid $\T$ has infinite packing chromatic number, $\chi_\rho(\T) = \infty$~\cite{Finbow2010}, whereas Subercaseaux and Heule resolved the infinite square grid via formally checked SAT proofs to $\chi_\rho(\Z^2) = 15$~\cite{Subercaseaux2023}.
+Because $\chi_\rho(\T) = \infty$, subsequent work has focused on relaxed sequences on $\T$ that admit finite chromatic numbers, including:
+\begin{enumerate}
+    \item \textbf{$(d,n)$-packing colorings}, where $s_i = d + \lfloor (i-1)/n \rfloor$~\cite{Gastineau2015,Korze2019}. For $(d,n) = (2,3)$, the sequence is $S = (2,2,2, 3,3,3, 4,4,4, \dots)$, and Kor\v{z}e, Marku\v{s}, and Vesel~\cite{Korze2019} established $14 \le \chi^{2,3}_\rho(\T) \le 24$.
+    \item \textbf{$2$-quasi-packing colorings}, where $S_2 = (1, 1, 2, 3, 4, \dots)$, i.e.\ $s_1 = s_2 = 1$ and $s_i = i - 1$ for $i \ge 3$. Grochowski and Junosza-Szaniawski~\cite{Grochowski2025} proved $11 \le \chi_{S_2}(\T) \le 33$. More recently, Han, Zheng, and Zhang~\cite{Han2025} reported SAT-based bounds $14 \le \chi_{S_2}(\T) \le 25$ in their preprint abstract without releasing machine-checkable UNSAT proof certificates.
+\end{enumerate}
+
+In computer-assisted combinatorics, uncertified solver runs leave open the risk of solver bugs, memory errors, or encoding mistakes.
+Following the certificate-first methodology of Subercaseaux and Heule~\cite{Subercaseaux2023} and the HOL4/CakeML-verified LRAT checker \texttt{cake\_lpr}~\cite{Tan2021}, we contribute three strictly improved bounds ($\chi^{2,3}_\rho(\T) \ge 15$, $\chi^{2,3}_\rho(\T) \le 21$, and $\chi_{S_2}(\T) \le 18$), an independent \texttt{cake\_lpr}-verified cube-and-conquer proof of $\chi_{S_2}(\T) \ge 13$, the exact finite-ball sequence $\chi_{S_2}(B_r^{\T}(0))$ for $r = 0, \dots, 7$, and a transparent trusted-base audit.
+
+\begin{table}[h]
+\centering
+\small
+\caption{Summary of verified mathematical results in this paper.}
+\label{tab:summary}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Problem & Prior Literature & This Work & Artifact \\
+\midrule
+$\chi^{2,3}_\rho(\T)$ lower & $\ge 14$~\cite{Korze2019} & $\mathbf{\ge 15}$ & \texttt{24\,KB} binary LRAT (\texttt{cake\_lpr}) \\
+$\chi^{2,3}_\rho(\T)$ upper & $\le 24$~\cite{Korze2019} & $\mathbf{\le 21}$ & $14 \times 28$ torus ($N{=}392$, $22{,}236$ offsets) \\
+$\chi_{S_2}(\T)$ upper & $\le 33$~\cite{Grochowski2025}; $\le 25$~\cite{Han2025}$^*$ & $\mathbf{\le 18}$ & $24 \times 48$ torus ($N{=}1{,}152$, $53{,}652$ offsets) \\
+$\chi_{S_2}(\T)$ lower & $\ge 11$~\cite{Grochowski2025}; $\ge 14$~\cite{Han2025}$^*$ & $\mathbf{\ge 13}$ (cert.) & $164$-leaf C\&C + \texttt{71\,KB} cover (\texttt{cake\_lpr}) \\
+$\chi_{S_2}(B_r^{\T}(0))$ & --- & $1,3,6,8,9,10,11,12$ & $r=0..7$ exact ($B_7$: $37$-leaf \texttt{cake\_lpr}) \\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize $^*$Uncertified SAT bounds reported in SSRN abstract~\cite{Han2025}.
+\end{table}
+
+% ============================================================================
+\section{Preliminaries}
+% ============================================================================
+
+We represent the infinite triangular grid $\T$ on vertex set $\Z^2$ with axial coordinates $(x,y)$; for $\Delta x = x_1 - x_2$ and $\Delta y = y_1 - y_2$, edges connect vertices at graph distance $1$ under the metric
+\begin{equation}
+d_{\T}\bigl((x_1,y_1),(x_2,y_2)\bigr) = \frac{|\Delta x| + |\Delta y| + |\Delta x + \Delta y|}{2} = \max\bigl(|\Delta x|, |\Delta y|, |\Delta x + \Delta y|\bigr).
+\end{equation}
+Each vertex $(x,y)$ has six neighbors: $(x \pm 1, y)$, $(x, y \pm 1)$, and $(x \pm 1, y \mp 1)$.
+The closed ball of radius $r \ge 0$ around the origin is
+\[
+B_r^{\T}(0) = \{v \in \Z^2 : d_{\T}(0, v) \le r\}, \qquad |B_r^{\T}(0)| = 1 + 3r(r+1).
+\]
+A subset $P \subseteq V(\T)$ is a \emph{$t$-packing} if $d_{\T}(u, v) > t$ for all distinct $u, v \in P$.
+
+\begin{lemma}[Isometric induced balls]
+\label{lem:isometric}
+For every $r \ge 0$, the induced subgraph $\T[B_r^{\T}(0)]$ is isometric in $\T$: for all $u, v \in B_r^{\T}(0)$, $d_{\T[B_r^{\T}(0)]}(u, v) = d_{\T}(u, v)$.
+\end{lemma}
+
+\begin{proof}
+Write $u = (x_1, y_1)$ and $v = (x_2, y_2)$, with third coordinate $z_i = x_i + y_i$, so $w \in B_r^{\T}(0)$ iff $|x|, |y|, |z| \le r$.
+Set $\Delta x = x_2 - x_1$, $\Delta y = y_2 - y_1$, and $\Delta z = z_2 - z_1 = \Delta x + \Delta y$, so the triple $(\Delta x, \Delta y, -\Delta z)$ sums to $0$.
+Whenever $u \neq v$, let $M = d_{\T}(u, v) = \max(|\Delta x|, |\Delta y|, |-\Delta z|) \ge 1$.
+Because the three entries sum to $0$, this triple has both a positive entry and a negative entry, and no two entries of magnitude $M$ can share a sign (if two equaled $\pm M$, the third would equal $\mp 2M$, contradicting $\max = M$).
+Thus we may pick an entry of magnitude $M$ together with an entry of opposite sign---necessarily including any second entry of magnitude $M$ when two tie---and move both by $1$ toward $0$ while holding the third coordinate fixed (via the unique matching unit step in $\{(\pm 1, 0), (0, \pm 1), (\pm 1, \mp 1)\}$).
+This unit step reduces $d_{\T}(u, v)$ by $1$ while moving each coordinate $a \in \{x, y, z\}$ monotonically inside $[\min(a_1, a_2), \max(a_1, a_2)] \subseteq [-r, r]$.
+By induction on $d_{\T}(u, v)$, every intermediate vertex lies in $B_r^{\T}(0)$.
+\end{proof}
+
+% ============================================================================
+\section{Tightened Bounds: \texorpdfstring{$15 \le \chi^{2,3}_\rho(\T) \le 21$}{15 <= chi(2,3)(T) <= 21}}
+% ============================================================================
+
+For a $(2,3)$-packing coloring, color $i$ has threshold $s_i = 2 + \lfloor (i-1)/3 \rfloor$.
+In particular, a $14$-coloring uses thresholds $(2,2,2, 3,3,3, 4,4,4, 5,5,5, 6,6)$, and a $21$-coloring has maximum threshold $s_{21} = 8$.
+
+\subsection{Lower Bound: \texorpdfstring{$\chi^{2,3}_\rho(\T) \ge 15$}{chi(2,3)(T) >= 15}}
+
+\begin{lemma}[Diameter-bounded tiles]
+\label{lem:tiles}
+Define the elementary triangle $\Delta = \{(0,0), (1,-1), (0,-1)\}$ and five finite subsets of $\Z^2$:
+\begin{align*}
+A_2 &= B_1^{\T}(0), & |A_2| &= 7, & \operatorname{diam}(A_2) &= 2,\\
+A_3 &= \{(x,y) \in [-1,2]^2 \cap \Z^2 : -1 \le x+y \le 2\}, & |A_3| &= 12, & \operatorname{diam}(A_3) &= 3,\\
+A_4 &= B_2^{\T}(0), & |A_4| &= 19, & \operatorname{diam}(A_4) &= 4,\\
+A_5 &= \{v \in \Z^2 : \min_{t \in \Delta} d_{\T}(v, t) \le 2\}, & |A_5| &= 27, & \operatorname{diam}(A_5) &= 5,\\
+A_6 &= B_3^{\T}(0), & |A_6| &= 37, & \operatorname{diam}(A_6) &= 6.
+\end{align*}
+Every tile satisfies $A_t \subseteq B_3^{\T}(0)$, and for any $t$-packing $P \subseteq \Z^2$ and any translate $u \in \Z^2$, $|(u + A_t) \cap P| \le 1$.
+\end{lemma}
+
+\begin{proof}
+The cardinalities, diameters, and containment $A_t \subseteq B_3^{\T}(0)$ follow by direct finite enumeration (independently verified by \texttt{verify\_all.py}).
+If two distinct vertices $x, y \in (u + A_t) \cap P$ existed, then $d_{\T}(x, y) \le \operatorname{diam}(A_t) = t$, contradicting that $P$ is a $t$-packing.
+\end{proof}
+
+Summing the naive single-color density caps $1/|A_{s_i}|$ across $14$ colors yields
+\[
+C_{14} = \frac{3}{7} + \frac{3}{12} + \frac{3}{19} + \frac{3}{27} + \frac{2}{37} = \frac{177{,}445}{177{,}156} \approx 1.00163133,
+\]
+exceeding $1$ by a slack of only $289/177{,}156 \approx 0.00163133$.
+
+\begin{lemma}[Certified two-pack miss lemma]
+\label{lem:shot23}
+Let $P_2, P_3 \subseteq \Z^2$ be disjoint sets such that $P_2$ is a $2$-packing and $P_3$ is a $3$-packing.
+Then for every $w \in \Z^2$, there exists at least one center $u \in w + B_5^{\T}(0)$ such that either $(u + A_2) \cap P_2 = \emptyset$ or $(u + A_3) \cap P_3 = \emptyset$.
+\end{lemma}
+
+\begin{proof}
+By translation invariance, set $w = (0,0)$.
+Let $V_5 = \bigcup_{z \in B_5^{\T}(0)} \bigl((z + A_2) \cup (z + A_3)\bigr)$; direct enumeration gives $|B_5^{\T}(0)| = 91$ centers and $|V_5| = 147$ vertices.
+We construct a direct DIMACS CNF formula \texttt{shot23\_R5.cnf} over $2|V_5| = 294$ Boolean variables $p_2(v), p_3(v)$ ($v \in V_5$) containing exactly $3{,}518$ clauses:
+\begin{itemize}
+    \item Disjointness: $\neg p_2(v) \lor \neg p_3(v)$ for all $v \in V_5$ ($147$ clauses).
+    \item Packing rules: $\neg p_2(u) \lor \neg p_2(v)$ for all $u \neq v$ with $d_{\T}(u,v) \le 2$, and $\neg p_3(u) \lor \neg p_3(v)$ for all $u \neq v$ with $d_{\T}(u,v) \le 3$ ($3{,}189$ clauses).
+    \item Zero-miss clauses: $\bigvee_{a \in A_2} p_2(z + a)$ and $\bigvee_{a \in A_3} p_3(z + a)$ for all $z \in B_5^{\T}(0)$ ($182$ clauses).
+\end{itemize}
+No symmetry breaking, dominance clauses, or auxiliary variables are used.
+CaDiCaL~3.1.0~\cite{Biere2024} refutes \texttt{shot23\_R5.cnf} (solving the ASCII probe in $0.004\text{ s}$) and produces a $24{,}073$-byte binary LRAT certificate (\texttt{shot23\_R5\_v31.blrat}, SHA-256 \texttt{9d2001b02811b2cb...}) and $55{,}747$-byte ASCII LRAT certificate, both verified as \texttt{s VERIFIED UNSAT} by \texttt{cake\_lpr}~\cite{Tan2021}.
+\end{proof}
+
+\begin{theorem}
+\label{thm:23bound}
+The infinite triangular grid satisfies $\chi^{2,3}_\rho(\T) \ge 15$.
+In fact, even the finite ball $B_{5403}^{\T}(0)$ admits no $(2,3)$-packing $14$-coloring.
+\end{theorem}
+
+\begin{proof}
+Suppose for contradiction that $c : B_{M+6}^{\T}(0) \to \{1, \dots, 14\}$ is a valid $(2,3)$-packing $14$-coloring, where $M = 5397$.
+By Lemma~\ref{lem:isometric}, distances in $\T[B_{M+6}^{\T}(0)]$ coincide with $d_{\T}$.
+Set $Q_M = B_M^{\T}(0)$, $U = B_{M+3}^{\T}(0)$, and $W = B_{M-2}^{\T}(0)$.
+For each color $i \in \{1, \dots, 14\}$ with threshold $t = s_i$ and color class $P_i = c^{-1}(i)$, define $m_i(u) = 1 - |(u + A_t) \cap P_i| \in \{0, 1\}$ for every $u \in U$.
+Because every $v \in Q_M$ satisfies $v - A_t \subseteq U$, each $v \in Q_M \cap P_i$ appears in exactly $|A_t|$ translates $u + A_t$ with $u \in U$, while vertices outside $Q_M$ contribute non-negatively:
+\begin{equation}
+\label{eq:dc}
+|Q_M \cap P_i| \le \frac{1}{|A_t|} \sum_{u \in U} |(u + A_t) \cap P_i| = \frac{|U|}{|A_t|} - \frac{1}{|A_t|} \sum_{u \in U} m_i(u).
+\end{equation}
+Pair the six smallest-threshold color classes into three disjoint pairs $(P_1, P_4)$, $(P_2, P_5)$, and $(P_3, P_6)$, where $s_a = 2$ and $s_b = 3$.
+For every $w \in W$, $w + B_5^{\T}(0) \subseteq U$ and $w + B_5^{\T}(0) + A_t \subseteq B_{M+6}^{\T}(0)$.
+By Lemma~\ref{lem:shot23}, $\sum_{u \in w + B_5^{\T}(0)} (m_a(u) + m_b(u)) \ge 1$ for every $w \in W$.
+Because each $u \in U$ belongs to at most $|B_5^{\T}(0)| = 91$ translates $w + B_5^{\T}(0)$, summing over all $w \in W$ gives $\sum_{u \in U} (m_a(u) + m_b(u)) \ge |W|/91$.
+Since $1/7 > 1/12$, each pair satisfies
+\[
+\frac{1}{7} \sum_{u \in U} m_a(u) + \frac{1}{12} \sum_{u \in U} m_b(u) \ge \frac{1}{12} \sum_{u \in U} \bigl(m_a(u) + m_b(u)\bigr) \ge \frac{|W|}{1092}.
+\]
+Summing~\eqref{eq:dc} over all $14$ colors yields
+\begin{equation}
+\label{eq:contra}
+|Q_M| \le |U| \cdot \frac{177{,}445}{177{,}156} - |W| \cdot \frac{1}{364}.
+\end{equation}
+Evaluating~\eqref{eq:contra} in exact rational arithmetic at $M = 5397$, where $|Q_M| = |B_{5397}^{\T}(0)| = 87{,}399{,}019$, $|U| = |B_{5400}^{\T}(0)| = 87{,}496{,}201$, and $|W| = |B_{5395}^{\T}(0)| = 87{,}334{,}261$, yields
+\[
+|Q_M| - \left(|U| \cdot \frac{177{,}445}{177{,}156} - |W| \cdot \frac{1}{364}\right) = \frac{13{,}887{,}547}{1{,}151{,}514} \approx 12.06025 > 0,
+\]
+contradicting~\eqref{eq:contra} (asymptotic net density $1{,}150{,}229/1{,}151{,}514 \approx 0.998884 < 1$).
+\end{proof}
+
+\begin{remark}
+Radii $R \in \{1, 2, 3, 4\}$ in Lemma~\ref{lem:shot23} are all satisfiable ($0.002\text{--}0.004\text{ s}$); $R=5$ is the minimal ball radius yielding UNSAT.
+\end{remark}
+
+\subsection{Upper Bound: \texorpdfstring{$\chi^{2,3}_\rho(\T) \le 21$}{chi(2,3)(T) <= 21}}
+
+\begin{theorem}
+\label{thm:23upper}
+The infinite triangular grid satisfies $\chi^{2,3}_\rho(\T) \le 21$.
+\end{theorem}
+
+\begin{proof}
+Consider the sublattice $\Lambda = 14\Z \times 28\Z \subset \Z^2$ of index $N = 392$.
+Every nonzero vector $v = (14p, 28q) \in \Lambda$ satisfies $d_{\T}(0, v) = 14 \max(|p|, 2|q|, |p + 2q|) \ge 14$, so the shortest nonzero lattice vector has length $\lambda_1(\Lambda) = 14$.
+Using tabu local search on the quotient torus $\T/\Lambda$ ({\small\texttt{src/torus\_ls2\_plus.cpp}}), we constructed an explicit $21$-coloring $c_0$ of $\{0, \dots, 13\} \times \{0, \dots, 27\}$, archived as {\small\texttt{tri\_23\_packing\_k21\_H14\_0\_28.json}} under {\small\texttt{proofs/witnesses/}} (SHA-256 {\small\texttt{1bcea4b61bd30f12...}}).
+Extend $c_0$ periodically to all of $\Z^2$ by $c(x, y) = c_0(x \bmod 14, y \bmod 28)$.
+The largest required threshold among colors $1, \dots, 21$ is $s_{21} = 8 < 14 = \lambda_1(\Lambda)$, so distinct periodic translates of the same vertex lie at distance at least $14 > s_i$.
+Two independent verification implementations in \texttt{verify\_all.py} exhaustively check every fundamental-domain vertex $u$ against every neighbor within its forbidden radius $s_{c(u)}$ ($22{,}236$ directed offsets checked), confirming zero conflicts and exact color class counts $(56,56,56, 26,24,26, 16,14,16, 14,14,14, 8,8,8, 6,6,6, 6,6,6)$ summing to $392$.
+\end{proof}
+
+% ============================================================================
+\section{Improved Bounds and Certificates for \texorpdfstring{$2$}{2}-Quasi-Packing Colorings}
+% ============================================================================
+
+For $S_2 = (1, 1, 2, 3, 4, \dots)$, Grochowski and Junosza-Szaniawski proved $11 \le \chi_{S_2}(\T) \le 33$~\cite{Grochowski2025}, and Han, Zheng, and Zhang reported uncertified SAT bounds $14 \le \chi_{S_2}(\T) \le 25$~\cite{Han2025}.
+Here we lower the upper bound by seven colors to $\chi_{S_2}(\T) \le 18$, provide an independent \texttt{cake\_lpr}-verified cube-and-conquer proof certificate establishing $\chi_{S_2}(\T) \ge 13$, prove the soundness of both the origin-pinned and unpinned optimized encodings used, and determine the exact finite-ball sequence $\chi_{S_2}(B_r^{\T}(0))$ for $r = 0, \dots, 7$.
+
+\subsection{Upper Bound: \texorpdfstring{$\chi_{S_2}(\T) \le 18$}{chi(S2)(T) <= 18}}
+
+\begin{theorem}
+\label{thm:s2upper}
+The infinite triangular grid satisfies $\chi_{S_2}(\T) \le 18$.
+\end{theorem}
+
+\begin{proof}
+Consider the sublattice $\Lambda = 24\Z \times 48\Z \subset \Z^2$ of index $N = 1{,}152$.
+Every nonzero vector $v = (24p, 48q) \in \Lambda$ satisfies $d_{\T}(0, v) = 24 \max(|p|, 2|q|, |p + 2q|) \ge 24$, so $\lambda_1(\Lambda) = 24$.
+In $S_2$, colors $1$ and $2$ are independent sets ($s_1 = s_2 = 1$).
+Pre-assigning the two cosets $\{(x, y) : (x - y) \equiv 1 \pmod 3\}$ and $\{(x, y) : (x - y) \equiv 2 \pmod 3\}$ to colors $1$ and $2$ ($384$ vertices each, $2/3$ of the torus) leaves a sparse residual set of $384$ vertices for colors $3, \dots, 18$.
+Using coset-reduced tabu search ({\small\texttt{src/torus\_ls2\_coset.cpp}}), we constructed an explicit $18$-coloring $c_0$ of $\{0, \dots, 23\} \times \{0, \dots, 47\}$, archived as {\small\texttt{tri\_s2\_packing\_k18\_H24\_0\_48.json}} under {\small\texttt{proofs/witnesses/}} (SHA-256 {\small\texttt{d1a3e7585229e087...}}).
+Extend $c_0$ periodically to $\Z^2$ by $c(x, y) = c_0(x \bmod 24, y \bmod 48)$.
+The largest required threshold is $s_{18} = 17 < 24 = \lambda_1(\Lambda)$, so distinct translates of any vertex lie at distance at least $24 > s_i$.
+Both independent verifiers in \texttt{verify\_all.py} check all $1{,}152$ fundamental-domain vertices against all $53{,}652$ forbidden-radius directed offsets, confirming zero conflicts and exact color class counts $(384,384, 95,96, 48,30, 24,24, 10,10, 8,8, 6,5, 6,6, 4,4)$ summing to $1{,}152$.
+\end{proof}
+
+\subsection{Encoding Soundness, Lower-Bound Certificate, and Exact Finite Balls}
+
+\begin{proposition}[Soundness of origin-pinned $\Phi$-minimizing encoding]
+\label{prop:s2sound}
+Let $r \ge 1$, $k \ge 6$, and $3 \le p \le k < 2r + 1$.
+If $\T$ admits a $2$-quasi-packing $k$-coloring, then $B_r^{\T}(0)$ admits a $2$-quasi-packing $k$-coloring satisfying all clauses of \texttt{encode\_triharness\_pinned(r, k, p)}:
+\begin{enumerate}
+    \item origin pin $c(0,0) = p$;
+    \item exact-one domains and elementary-triangle clauses ($c(u) \ge 3$ for at least one vertex of every unit triangle);
+    \item hierarchical spatial-tree distance conflicts using exact $\ell_\infty$ coordinates $(x, y, x+y)$;
+    \item dominance clauses for colors $1, 2, 3$ at every vertex $v \neq (0,0)$ requiring that $c(v) > \max(t, 2)$ implies a vertex of color $t$ within distance $s_t$ of $v$;
+    \item $D_6$ central-clique canonical witness clauses, the earliest-ordinary-block color-$k$ guard, truncated $D_6$ lex-leader prefixes over colors $\ge 3$, and a truncated color-$2 \ge_{\mathrm{lex}}$ color-$1$ prefix.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Given any $k$-coloring of $\T$, if color $p$ occurs at some vertex $v$, translate $v \mapsto (0,0)$; otherwise recolor $(0,0)$ to $p$ (which introduces no conflict since $p$ is unused elsewhere).
+Restricting to $B_r^{\T}(0)$ yields a nonempty set $\mathcal{C}_p$ of valid $k$-colorings with $c(0,0) = p$.
+Because $k < 2r + 1$, no singleton-color clauses are generated.
+Conditions (1) and (2) hold for all $c \in \mathcal{C}_p$ by definition of $S_2$ and the fact that colors $1$ and $2$ are independent sets.
+For (3), in coordinates $(x, y, x+y)$, $d_{\T}(u, v) = \|u - v\|_\infty$; the spatial tree partitions vertices recursively and emits a cross-block exclusion $\neg \mathrm{occ}(A) \lor \neg \mathrm{occ}(B)$ only when $\max_{u \in A, v \in B} d_{\T}(u, v) \le s_t$, recursing to subblocks whenever some cross pair conflicts and another does not, so every conflicting vertex pair is excluded and no valid coloring is removed.
+
+Define the potential function
+\[
+\Phi_p(c) = \sum_{v \in B_r^{\T}(0) \setminus \{(0,0)\}} \max\bigl(c(v), 2\bigr).
+\]
+Crucially, $\Phi_p(c)$ is invariant both under every automorphism $g \in D_6$ (each fixing $(0,0)$) and under the color swap $1 \leftrightarrow 2$ (since $\max(1,2) = \max(2,2) = 2$).
+Let $\mathcal{M} = \arg\min_{c \in \mathcal{C}_p} \Phi_p(c)$.
+Every $c \in \mathcal{M}$ satisfies (4): if some $v \neq (0,0)$ had $c(v) \ge 3$ and no neighbor of color $1$ (resp.\ $2$) at distance $1$, recoloring $v$ to $1$ (resp.\ $2$) would remain valid with $c(0,0)=p$ and strictly decrease $\Phi_p(c)$; likewise if $c(v) \ge 4$ had no color-$3$ vertex within distance $2$, recoloring $v$ to $3$ would strictly decrease $\Phi_p(c)$.
+
+Because $\mathcal{M}$ is $D_6 \times \Z_2$-invariant and $k \ge 6$, all four top ordinary color blocks ($k, k-1, k-2, k-3$) and all central blocks ($k, \dots, 3$) use strictly colors $\ge 3$.
+Let $\mathcal{M}^* \subseteq \mathcal{M}$ maximize the $D_6$-ordered occupancy vector $V(c)$ built from central cliques $B_{\lfloor (t-1)/2 \rfloor}^{\T}(0)$ for $t = k, \dots, 3$, followed by remaining vertices for colors $k, k-1, k-2, k-3$.
+Each central block has diameter $\le t - 1 = s_t$, so it holds at most one vertex of color $t$; thus the first occupied central block places its unique witness at a $D_6$-canonical vertex.
+If all central blocks were empty, the earliest occupied vertex of color $k$ would likewise be $D_6$-canonical (a condition also vacuously satisfied here because $c(0,0) = p \ge 3$ occupies the central block of color $p$).
+Every $c \in \mathcal{M}^*$ satisfies $V(c) \ge_{\mathrm{lex}} V(g \cdot c)$ for all $g \in D_6$, and hence satisfies every truncated prefix; dropping any repeated literal pair $(a, b)$ or $(b, a)$ inside a prefix preserves the tied-prefix relation because $a = b$ already holds whenever the prefix remains tied up to the duplicate occurrence.
+Finally, because $V(c)$ ignores colors $1$ and $2$, $\mathcal{M}^*$ remains invariant under $1 \leftrightarrow 2$; choosing $c^* \in \mathcal{M}^*$ maximizing the color-$2$ occupancy vector satisfies $\mathrm{occ}_2 \ge_{\mathrm{lex}} \mathrm{occ}_1$ and its prefix, establishing (5).
+\end{proof}
+
+\begin{corollary}[Unpinned finite-ball equisatisfiability]
+\label{cor:unpinned}
+Let $r \ge 1$ and $6 \le k < 2r + 1$.
+The unpinned formula generated by \texttt{triharness\_synth\_codex.generate\_cnf("tri2q", \{"radius": r\}, k)} is equisatisfiable with the existence of a $2$-quasi-packing $k$-coloring of the finite ball $B_r^{\T}(0)$.
+\end{corollary}
+
+\begin{proof}
+Replace $\mathcal{C}_p$ in the proof of Proposition~\ref{prop:s2sound} by the set $\mathcal{C}$ of all valid $k$-colorings of $B_r^{\T}(0)$, and minimize the $D_6 \times \Z_2$-invariant potential $\Phi_{\mathrm{all}}(c) = \sum_{v \in B_r^{\T}(0)} \max(c(v), 2)$ over all vertices of $B_r^{\T}(0)$.
+Every minimizer satisfies the dominance clauses at every vertex (including $(0,0)$).
+Maximizing the identical color-$\ge 3$ vector $V(c)$ over $D_6$ justifies both the central-clique canonical witness clauses and, when all central blocks are empty, the earliest-ordinary-block color-$k$ guard (the \texttt{if not singletons:} block of \texttt{\_break\_symmetry} in \texttt{src/triharness\_synth\_codex.py}): if the smallest index $i$ with $c(v_i) = k$ were not minimal in its $D_6$ orbit, applying the automorphism mapping $v_i$ to its canonical representative would keep all central blocks empty and strictly increase $V(c)$.
+Breaking the remaining $1 \leftrightarrow 2$ symmetry last yields a valid model of the unpinned CNF.
+\end{proof}
+
+\begin{theorem}
+\label{thm:s2certs}
+The infinite triangular grid satisfies $\chi_{S_2}(\T) \ge 13$, established by a \texttt{cake\_lpr}-verified cube-and-conquer proof certificate.
+\end{theorem}
+
+\begin{proof}
+Let $F$ be the base CNF \texttt{base\_B9\_k12\_pin7.cnf} produced by {\small\texttt{encode\_triharness\_pinned}} at $(r, k, p) = (9, 12, 7)$ ($9{,}692$ variables, $55{,}647$ clauses, SHA-256 \texttt{db3c98e55ec3e05e...}).
+We partition $F$ across neighbor assignments of $(0,0)$ into $164$ leaf cubes $L_1, \dots, L_{164}$:
+\begin{enumerate}
+    \item Each of the $164$ leaf subproblems $F \land L_j$ was proved UNSAT by CaDiCaL~3.1.0 (sum of per-leaf wall times: $3{,}076.9\text{ s}$ solve and $389.94\text{ s}$ check across the $164$ verified leaves, excluding two timed-out parent cubes in batch~1 that were subdivided into batch~2; $13.434\text{ GB}$ raw / $5.201\text{ GB}$ gzip-compressed binary LRAT) and verified \texttt{s VERIFIED UNSAT} by \texttt{cake\_lpr} ($164/164$ verified, zero failures).
+    \item The cover tautology $F_{\mathrm{cover}} = F \land \bigwedge_{j=1}^{164} (\neg L_j)$ (\texttt{cover\_tautology.cnf}, checked 1-to-1 against all $164$ leaf cubes by \texttt{verify\_all.py}) was refuted in $0.019\text{ s}$ and verified \texttt{s VERIFIED UNSAT} by \texttt{cake\_lpr} via \texttt{cover\_tautology.blrat} ($71{,}060$ bytes, SHA-256 \texttt{ca92edada96dd0e9...}) in $0.036\text{ s}$.
+\end{enumerate}
+Hence $F$ is unsatisfiable, and by Proposition~\ref{prop:s2sound} ($r=9, k=12 \ge 6, p=7$), $\chi_{S_2}(\T) \ge 13$.
+(We additionally archive the monolithic \texttt{cake\_lpr} certificate for origin-pinned $B_7^{\T}(0), k=11, c(0,0)=6$, solved in $30.16\text{ s}$ and checked in $8.19\text{ s}$, $200.1\text{ MiB}$ / $209.8\text{ MB}$ binary LRAT.)
+\end{proof}
+
+\begin{theorem}[Exact finite-ball sequence]
+\label{thm:balls}
+For $r = 0, 1, 2, 3, 4, 5, 6, 7$, the exact $2$-quasi-packing chromatic numbers of the finite triangular balls $B_r^{\T}(0)$ are
+\[
+\chi_{S_2}(B_r^{\T}(0)) = 1, 3, 6, 8, 9, 10, 11, 12.
+\]
+\end{theorem}
+
+\begin{proof}
+By Lemma~\ref{lem:isometric}, $d_{\T[B_r^{\T}(0)]} = d_{\T}$ on $B_r^{\T}(0)$.
+For each $r \in \{0, \dots, 7\}$, an explicit coloring archived in \texttt{proofs/finite\_balls\_s2/} passes independent pairwise distance verification in \texttt{verify\_all.py}, giving upper bounds $1, 3, 6, 8, 9, 10, 11, 12$.
+For $r \in \{1, 2, 3, 4\}$, unsatisfiability at $k - 1$ is verified by \texttt{cake\_lpr} on pure direct CNFs with zero symmetry breaking.
+For $r = 5$ ($k=9$) and $r = 6$ ($k=10$), unsatisfiability is verified by \texttt{cake\_lpr} on the unpinned \texttt{triharness\_synth\_codex} CNFs, which are equisatisfiable with finite-ball $k$-colorability by Corollary~\ref{cor:unpinned} ($6 \le k < 2r + 1$).
+For $r = 7$ ($k = 11$, satisfying $6 \le 11 < 15$), the unpinned base CNF \texttt{base\_B7\_k11\_unpinned.cnf} ($6{,}375$ variables, $32{,}190$ clauses, SHA-256 \texttt{7d82c6e641f80deb...}) is partitioned across origin and adjacent-vertex assignments into $37$ leaf cubes: all $37/37$ leaves were refuted by CaDiCaL~3.1.0 and verified \texttt{s VERIFIED UNSAT} by \texttt{cake\_lpr} (sum of per-leaf wall times: $1{,}237.65\text{ s}$ solve and $179.09\text{ s}$ check; $6.947\text{ GB}$ raw / $2.630\text{ GB}$ gzip-compressed binary LRAT), and the $37$-cube cover tautology ($32{,}190 + 37 = 32{,}227$ clauses) passed \texttt{cake\_lpr} via \texttt{cover\_tautology.blrat} ($17{,}448$ bytes, SHA-256 \texttt{e69215f665c94054...}, $0.008\text{ s}$ solve + $0.020\text{ s}$ check).
+By Corollary~\ref{cor:unpinned}, $\chi_{S_2}(B_7^{\T}(0)) = 12$.
+\end{proof}
+
+% ============================================================================
+\section{Trusted Computing Base and Reproducibility}
+% ============================================================================
+
+Each theorem separates human/Python reduction logic from machine-checked proof artifacts:
+\begin{itemize}
+    \item \textbf{Theorem~\ref{thm:23bound} ($\chi^{2,3}_\rho(\T) \ge 15$):} Minimal trusted base---five explicit finite tiles, a direct $3{,}518$-clause CNF regenerated clause-for-clause by \texttt{verify\_all.py}, a \texttt{24\,KB} binary LRAT proof checked by \texttt{cake\_lpr}, and exact rational arithmetic in \eqref{eq:contra}.
+    \item \textbf{Theorems~\ref{thm:23upper}, \ref{thm:s2upper} ($\chi^{2,3}_\rho(\T) \le 21$, $\chi_{S_2}(\T) \le 18$) and Theorem~\ref{thm:balls} upper bounds:} Explicit finite vertex-color maps verified directly by two independent distance checkers.
+    \item \textbf{Theorem~\ref{thm:s2certs} ($\chi_{S_2}(\T) \ge 13$) and Theorem~\ref{thm:balls} ($r=1,\dots,7$ lower bounds):} Relies on Proposition~\ref{prop:s2sound}, Corollary~\ref{cor:unpinned}, clause-for-clause CNF regeneration in \texttt{verify\_all.py} (covering \texttt{B1..B7} and \texttt{B9}), and \texttt{cake\_lpr} replay of all leaf proofs together with both cover tautologies.
+\end{itemize}
+
+All source code, CNF files, the \texttt{24\,KB} binary LRAT proof, both periodic witnesses ($k=21$ and $k=18$), both cover tautology proofs (\texttt{71\,KB} for $B_9$ and \texttt{17.4\,KB} for $B_7$), the $164$-leaf and $37$-leaf manifests, all $8$ finite-ball witnesses, and \texttt{verify\_all.py} (supporting quick in-repo checks, strict \texttt{-{}-full -{}-monolithic-dir}, and \texttt{-{}-replay-leaves}) are publicly archived on GitHub (\url{https://github.com/hamiltoneyeinc/triangular-grid-packing-certs}) and Zenodo (\url{https://doi.org/10.5281/zenodo.24570796}, DOI \nolinkurl{10.5281/zenodo.24570796}).
+Solver and checker builds used: CaDiCaL~3.1.0~\cite{Biere2024} and \texttt{cake\_lpr}~\cite{Tan2021}.
+An exploratory companion technical report documenting the AI-assisted SAT-encoder synthesis experiments that produced \texttt{triharness\_synth\_codex.py} is archived separately in \texttt{benchmark/BENCHMARK\_REPORT.md}.
+
+% ============================================================================
+\section*{Declaration of Generative AI and AI-Assisted Technologies}
+% ============================================================================
+
+During the preparation of this work, the author used frontier language models (Anthropic Claude, OpenAI Codex, and Google Gemini) to assist in designing and auditing SAT encodings (including the synthesis of \texttt{triharness\_synth\_codex.py}), drafting verification and local-search scripts, and editing manuscript prose.
+All mathematical claims were established exclusively through deterministic SAT solving, independent infinite-lift witness checkers, and formally verified \texttt{cake\_lpr} proof certificates; no language model output was trusted as proof.
+After using these tools, the author reviewed and verified the mathematical arguments and software artifacts and takes full responsibility for the content of the publication.
+
+{\small
+\bibliographystyle{plain}
+\bibliography{references}
+}
+
+\end{document}

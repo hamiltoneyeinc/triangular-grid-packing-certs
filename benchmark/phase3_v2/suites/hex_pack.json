@@ -1,0 +1,16 @@
+{
+  "family": "hex_pack",
+  "soundness": [
+    {"label": "s_4x6_k5", "params": {"rows": 4, "cols": 6}, "k": 5, "expected": "UNSAT"},
+    {"label": "s_6x8_k5", "params": {"rows": 6, "cols": 8}, "k": 5, "expected": "UNSAT"},
+    {"label": "s_4x6_k6", "params": {"rows": 4, "cols": 6}, "k": 6, "expected": "SAT"},
+    {"label": "s_6x8_k6", "params": {"rows": 6, "cols": 8}, "k": 6, "expected": "SAT"}
+  ],
+  "heldout": [
+    {"label": "h_14x16_k6", "params": {"rows": 14, "cols": 16}, "k": 6, "timeout_s": 30},
+    {"label": "h_18x20_k6", "params": {"rows": 18, "cols": 20}, "k": 6, "timeout_s": 30},
+    {"label": "h_12x14_k7", "params": {"rows": 12, "cols": 14}, "k": 7, "timeout_s": 30},
+    {"label": "h_16x18_k7", "params": {"rows": 16, "cols": 18}, "k": 7, "timeout_s": 30},
+    {"label": "h_20x20_k7", "params": {"rows": 20, "cols": 20}, "k": 7, "timeout_s": 30}
+  ]
+}

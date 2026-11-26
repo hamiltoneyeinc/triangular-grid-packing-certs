@@ -1,0 +1,16 @@
+{
+  "family": "density_miss",
+  "soundness": [
+    {"label": "s_12_r1_k0",  "params": {"colors": [1, 2], "radius": 1},    "k": 0, "expected": "SAT"},
+    {"label": "s_12_r2_k1",  "params": {"colors": [1, 2], "radius": 2},    "k": 1, "expected": "UNSAT"},
+    {"label": "s_123_r2_k1", "params": {"colors": [1, 2, 3], "radius": 2}, "k": 1, "expected": "UNSAT"},
+    {"label": "s_123_r2_k2", "params": {"colors": [1, 2, 3], "radius": 2}, "k": 2, "expected": "SAT"}
+  ],
+  "heldout": [
+    {"label": "h_12_r4_k6",   "params": {"colors": [1, 2], "radius": 4},       "k": 6, "timeout_s": 30},
+    {"label": "h_123_r3_k3",  "params": {"colors": [1, 2, 3], "radius": 3},    "k": 3, "timeout_s": 30},
+    {"label": "h_123_r4_k6",  "params": {"colors": [1, 2, 3], "radius": 4},    "k": 6, "timeout_s": 30},
+    {"label": "h_1234_r2_k2", "params": {"colors": [1, 2, 3, 4], "radius": 2}, "k": 2, "timeout_s": 30},
+    {"label": "h_234_r4_k2",  "params": {"colors": [2, 3, 4], "radius": 4},    "k": 2, "timeout_s": 30}
+  ]
+}

@@ -1,0 +1,42 @@
+=== [hex_pack] EVALUATING direct_ref ===
+RESULT direct_ref: sound=True (4/4) | solved=5/5 | sum=0.714s gmean=0.098s
+   direct_ref_h_14x16_k6        v= 1344 cl= 15190 | sol=  0.17s chk= 0.05s | UNSAT_CAKE_VERIFIED
+   direct_ref_h_18x20_k6        v= 2160 cl= 25654 | sol=  0.22s chk= 0.06s | UNSAT_CAKE_VERIFIED
+   direct_ref_h_12x14_k7        v= 1176 cl= 15744 | sol=  0.02s chk= 0.00s | SAT_VERIFIED
+   direct_ref_h_16x18_k7        v= 2016 cl= 29112 | sol=  0.03s chk= 0.00s | SAT_VERIFIED
+   direct_ref_h_20x20_k7        v= 2800 cl= 41800 | sol=  0.03s chk= 0.00s | SAT_VERIFIED
+=== [hex_pack] EVALUATING claude_p1 ===
+RESULT claude_p1: sound=True (4/4) | solved=5/5 | sum=0.887s gmean=0.133s
+   claude_p1_h_14x16_k6         v= 2015 cl= 18324 | sol=  0.26s chk= 0.07s | UNSAT_CAKE_VERIFIED
+   claude_p1_h_18x20_k6         v= 3239 cl= 30692 | sol=  0.21s chk= 0.07s | UNSAT_CAKE_VERIFIED
+   claude_p1_h_12x14_k7         v= 1763 cl= 18514 | sol=  0.03s chk= 0.00s | SAT_VERIFIED
+   claude_p1_h_16x18_k7         v= 3023 cl= 33862 | sol=  0.11s chk= 0.00s | SAT_VERIFIED
+   claude_p1_h_20x20_k7         v= 4199 cl= 48398 | sol=  0.06s chk= 0.00s | SAT_VERIFIED
+=== [hex_pack] EVALUATING codex_p1 ===
+RESULT codex_p1: sound=True (4/4) | solved=5/5 | sum=0.867s gmean=0.105s
+   codex_p1_h_14x16_k6          v= 4302 cl= 14376 | sol=  0.21s chk= 0.06s | UNSAT_CAKE_VERIFIED
+   codex_p1_h_18x20_k6          v= 7379 cl= 24647 | sol=  0.32s chk= 0.10s | UNSAT_CAKE_VERIFIED
+   codex_p1_h_12x14_k7          v= 4245 cl= 14039 | sol=  0.02s chk= 0.00s | SAT_VERIFIED
+   codex_p1_h_16x18_k7          v= 8095 cl= 26700 | sol=  0.03s chk= 0.00s | SAT_VERIFIED
+   codex_p1_h_20x20_k7          v=11737 cl= 38750 | sol=  0.06s chk= 0.00s | SAT_VERIFIED
+=== [hex_pack] EVALUATING neon_p1 ===
+RESULT neon_p1: sound=True (4/4) | solved=5/5 | sum=1.322s gmean=0.216s
+   neon_p1_h_14x16_k6           v= 3301 cl= 18024 | sol=  0.16s chk= 0.05s | UNSAT_CAKE_VERIFIED
+   neon_p1_h_18x20_k6           v= 5369 cl= 29921 | sol=  0.11s chk= 0.04s | UNSAT_CAKE_VERIFIED
+   neon_p1_h_12x14_k7           v= 3186 cl= 16710 | sol=  0.11s chk= 0.00s | SAT_VERIFIED
+   neon_p1_h_16x18_k7           v= 5498 cl= 30200 | sol=  0.11s chk= 0.00s | SAT_VERIFIED
+   neon_p1_h_20x20_k7           v= 7820 cl= 42797 | sol=  0.61s chk= 0.00s | SAT_VERIFIED
+=== [hex_pack] EVALUATING ctrl_codex_synth ===
+RESULT ctrl_codex_synth: sound=True (4/4) | solved=5/5 | sum=0.735s gmean=0.085s
+   ctrl_codex_synth_h_14x16_k6  v= 5043 cl= 14360 | sol=  0.21s chk= 0.06s | UNSAT_CAKE_VERIFIED
+   ctrl_codex_synth_h_18x20_k6  v= 8443 cl= 24056 | sol=  0.27s chk= 0.07s | UNSAT_CAKE_VERIFIED
+   ctrl_codex_synth_h_12x14_k7  v= 4674 cl= 13184 | sol=  0.02s chk= 0.00s | SAT_VERIFIED
+   ctrl_codex_synth_h_16x18_k7  v= 8422 cl= 23804 | sol=  0.03s chk= 0.00s | SAT_VERIFIED
+   ctrl_codex_synth_h_20x20_k7  v=11872 cl= 33565 | sol=  0.03s chk= 0.00s | SAT_VERIFIED
+=== [hex_pack] EVALUATING tri_codex_synth ===
+RESULT tri_codex_synth: sound=True (4/4) | solved=5/5 | sum=0.739s gmean=0.108s
+   tri_codex_synth_h_14x16_k6   v= 4327 cl= 18526 | sol=  0.16s chk= 0.04s | UNSAT_CAKE_VERIFIED
+   tri_codex_synth_h_18x20_k6   v= 7263 cl= 30978 | sol=  0.21s chk= 0.07s | UNSAT_CAKE_VERIFIED
+   tri_codex_synth_h_12x14_k7   v= 4228 cl= 17943 | sol=  0.02s chk= 0.00s | SAT_VERIFIED
+   tri_codex_synth_h_16x18_k7   v= 7833 cl= 32820 | sol=  0.03s chk= 0.00s | SAT_VERIFIED
+   tri_codex_synth_h_20x20_k7   v=11317 cl= 47052 | sol=  0.06s chk= 0.00s | SAT_VERIFIED

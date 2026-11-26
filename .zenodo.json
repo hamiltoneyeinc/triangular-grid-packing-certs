@@ -1,0 +1,24 @@
+{
+  "title": "Improved Machine-Checked Bounds for (2,3)-Packing and 2-Quasi-Packing Colorings of the Infinite Triangular Grid",
+  "description": "Formally verified cake_lpr LRAT proof certificates and independent infinite-lift witnesses establishing 15 <= chi^{2,3}_rho(T) <= 21, chi_{S_2}(T) <= 18, an independent cake_lpr cube-and-conquer proof of chi_{S_2}(T) >= 13 (164 leaves + 71 KB cover tautology), the exact finite-ball sequence chi_{S_2}(B_r(0)) = 1,3,6,8,9,10,11,12 (r=0..7, including 37-leaf cake_lpr proof for B_7), and companion exploratory SAT-encoding artifacts.",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Hamilton, Christopher",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "keywords": [
+    "packing coloring",
+    "triangular lattice",
+    "quasi-packing coloring",
+    "SAT solver",
+    "LRAT",
+    "cube-and-conquer",
+    "cake_lpr",
+    "computer-assisted proof",
+    "formal verification"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open"
+}

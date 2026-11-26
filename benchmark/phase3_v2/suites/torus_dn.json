@@ -1,0 +1,16 @@
+{
+  "family": "torus_dn",
+  "soundness": [
+    {"label": "s_4x4_12_k5", "params": {"a": 4, "s": 0, "b": 4, "d": 1, "n": 2}, "k": 5, "expected": "UNSAT"},
+    {"label": "s_5x5_12_k6", "params": {"a": 5, "s": 0, "b": 5, "d": 1, "n": 2}, "k": 6, "expected": "UNSAT"},
+    {"label": "s_6x6_12_k7", "params": {"a": 6, "s": 0, "b": 6, "d": 1, "n": 2}, "k": 7, "expected": "SAT"},
+    {"label": "s_6x6_12_k8", "params": {"a": 6, "s": 0, "b": 6, "d": 1, "n": 2}, "k": 8, "expected": "SAT"}
+  ],
+  "heldout": [
+    {"label": "h_5x5_12_k8",  "params": {"a": 5, "s": 0, "b": 5, "d": 1, "n": 2}, "k": 8,  "timeout_s": 30},
+    {"label": "h_6x6_24_k9",  "params": {"a": 6, "s": 0, "b": 6, "d": 2, "n": 4}, "k": 9,  "timeout_s": 30},
+    {"label": "h_6x6_24_k10", "params": {"a": 6, "s": 0, "b": 6, "d": 2, "n": 4}, "k": 10, "timeout_s": 30},
+    {"label": "h_6x6_25_k9",  "params": {"a": 6, "s": 0, "b": 6, "d": 2, "n": 5}, "k": 9,  "timeout_s": 30},
+    {"label": "h_7x7_24_k11", "params": {"a": 7, "s": 0, "b": 7, "d": 2, "n": 4}, "k": 11, "timeout_s": 30}
+  ]
+}

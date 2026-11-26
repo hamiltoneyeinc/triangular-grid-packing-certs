@@ -1,0 +1,740 @@
+[
+  {
+    "encoder": "direct_ref",
+    "family": "density_miss",
+    "soundness_passed": true,
+    "soundness_pass_count": 4,
+    "soundness_total": 4,
+    "heldout_solved": 5,
+    "heldout_total": 5,
+    "heldout_sum_sec": 0.163,
+    "heldout_geomean_sec": 0.013,
+    "soundness": [
+      {
+        "label": "direct_ref_s_12_r1_k0",
+        "vars": 52,
+        "clauses": 188,
+        "gen_sec": 0.0,
+        "solve_sec": 0.007,
+        "chk_sec": 0.0,
+        "total_sec": 0.007,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=19 misses=0<=0"
+      },
+      {
+        "label": "direct_ref_s_12_r2_k1",
+        "vars": 149,
+        "clauses": 506,
+        "gen_sec": 0.0,
+        "solve_sec": 0.003,
+        "chk_sec": 0.003,
+        "total_sec": 0.006,
+        "blrat_bytes": 13773,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "direct_ref_s_123_r2_k1",
+        "vars": 257,
+        "clauses": 1346,
+        "gen_sec": 0.0,
+        "solve_sec": 0.003,
+        "chk_sec": 0.002,
+        "total_sec": 0.006,
+        "blrat_bytes": 16469,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "direct_ref_s_123_r2_k2",
+        "vars": 313,
+        "clauses": 1457,
+        "gen_sec": 0.0,
+        "solve_sec": 0.003,
+        "chk_sec": 0.0,
+        "total_sec": 0.004,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=48 misses=2<=2"
+      }
+    ],
+    "heldout": [
+      {
+        "label": "direct_ref_h_12_r4_k6",
+        "vars": 1030,
+        "clauses": 2677,
+        "gen_sec": 0.002,
+        "solve_sec": 0.032,
+        "chk_sec": 0.0,
+        "total_sec": 0.033,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=91 misses=6<=6"
+      },
+      {
+        "label": "direct_ref_h_123_r3_k3",
+        "vars": 666,
+        "clauses": 2771,
+        "gen_sec": 0.001,
+        "solve_sec": 0.003,
+        "chk_sec": 0.0,
+        "total_sec": 0.004,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=75 misses=3<=3"
+      },
+      {
+        "label": "direct_ref_h_123_r4_k6",
+        "vars": 1599,
+        "clauses": 5405,
+        "gen_sec": 0.002,
+        "solve_sec": 0.114,
+        "chk_sec": 0.0,
+        "total_sec": 0.116,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=108 misses=6<=6"
+      },
+      {
+        "label": "direct_ref_h_1234_r2_k2",
+        "vars": 470,
+        "clauses": 3188,
+        "gen_sec": 0.001,
+        "solve_sec": 0.004,
+        "chk_sec": 0.0,
+        "total_sec": 0.004,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=61 misses=2<=2"
+      },
+      {
+        "label": "direct_ref_h_234_r4_k2",
+        "vars": 928,
+        "clauses": 6863,
+        "gen_sec": 0.003,
+        "solve_sec": 0.003,
+        "chk_sec": 0.0,
+        "total_sec": 0.006,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=127 misses=2<=2"
+      }
+    ]
+  },
+  {
+    "encoder": "claude_p1",
+    "family": "density_miss",
+    "soundness_passed": true,
+    "soundness_pass_count": 4,
+    "soundness_total": 4,
+    "heldout_solved": 5,
+    "heldout_total": 5,
+    "heldout_sum_sec": 0.097,
+    "heldout_geomean_sec": 0.017,
+    "soundness": [
+      {
+        "label": "claude_p1_s_12_r1_k0",
+        "vars": 51,
+        "clauses": 226,
+        "gen_sec": 0.001,
+        "solve_sec": 0.001,
+        "chk_sec": 0.0,
+        "total_sec": 0.002,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=19 misses=0<=0"
+      },
+      {
+        "label": "claude_p1_s_12_r2_k1",
+        "vars": 215,
+        "clauses": 858,
+        "gen_sec": 0.001,
+        "solve_sec": 0.003,
+        "chk_sec": 0.002,
+        "total_sec": 0.007,
+        "blrat_bytes": 8911,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "claude_p1_s_123_r2_k1",
+        "vars": 364,
+        "clauses": 1924,
+        "gen_sec": 0.002,
+        "solve_sec": 0.003,
+        "chk_sec": 0.003,
+        "total_sec": 0.008,
+        "blrat_bytes": 10076,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "claude_p1_s_123_r2_k2",
+        "vars": 395,
+        "clauses": 2009,
+        "gen_sec": 0.002,
+        "solve_sec": 0.003,
+        "chk_sec": 0.0,
+        "total_sec": 0.005,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=48 misses=2<=2"
+      }
+    ],
+    "heldout": [
+      {
+        "label": "claude_p1_h_12_r4_k6",
+        "vars": 837,
+        "clauses": 3357,
+        "gen_sec": 0.003,
+        "solve_sec": 0.016,
+        "chk_sec": 0.0,
+        "total_sec": 0.018,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=91 misses=6<=6"
+      },
+      {
+        "label": "claude_p1_h_123_r3_k3",
+        "vars": 750,
+        "clauses": 3808,
+        "gen_sec": 0.003,
+        "solve_sec": 0.007,
+        "chk_sec": 0.0,
+        "total_sec": 0.011,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=75 misses=3<=3"
+      },
+      {
+        "label": "claude_p1_h_123_r4_k6",
+        "vars": 1329,
+        "clauses": 6731,
+        "gen_sec": 0.005,
+        "solve_sec": 0.032,
+        "chk_sec": 0.0,
+        "total_sec": 0.037,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=108 misses=6<=6"
+      },
+      {
+        "label": "claude_p1_h_1234_r2_k2",
+        "vars": 592,
+        "clauses": 3857,
+        "gen_sec": 0.003,
+        "solve_sec": 0.003,
+        "chk_sec": 0.0,
+        "total_sec": 0.007,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=61 misses=2<=2"
+      },
+      {
+        "label": "claude_p1_h_234_r4_k2",
+        "vars": 1200,
+        "clauses": 9457,
+        "gen_sec": 0.009,
+        "solve_sec": 0.016,
+        "chk_sec": 0.0,
+        "total_sec": 0.024,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=127 misses=1<=2"
+      }
+    ]
+  },
+  {
+    "encoder": "codex_p1",
+    "family": "density_miss",
+    "soundness_passed": true,
+    "soundness_pass_count": 4,
+    "soundness_total": 4,
+    "heldout_solved": 5,
+    "heldout_total": 5,
+    "heldout_sum_sec": 0.157,
+    "heldout_geomean_sec": 0.019,
+    "soundness": [
+      {
+        "label": "codex_p1_s_12_r1_k0",
+        "vars": 65,
+        "clauses": 226,
+        "gen_sec": 0.0,
+        "solve_sec": 0.001,
+        "chk_sec": 0.0,
+        "total_sec": 0.002,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=19 misses=0<=0"
+      },
+      {
+        "label": "codex_p1_s_12_r2_k1",
+        "vars": 198,
+        "clauses": 806,
+        "gen_sec": 0.0,
+        "solve_sec": 0.003,
+        "chk_sec": 0.002,
+        "total_sec": 0.006,
+        "blrat_bytes": 4716,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "codex_p1_s_123_r2_k1",
+        "vars": 343,
+        "clauses": 1616,
+        "gen_sec": 0.001,
+        "solve_sec": 0.003,
+        "chk_sec": 0.002,
+        "total_sec": 0.006,
+        "blrat_bytes": 7977,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "codex_p1_s_123_r2_k2",
+        "vars": 537,
+        "clauses": 1812,
+        "gen_sec": 0.001,
+        "solve_sec": 0.003,
+        "chk_sec": 0.0,
+        "total_sec": 0.004,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=48 misses=2<=2"
+      }
+    ],
+    "heldout": [
+      {
+        "label": "codex_p1_h_12_r4_k6",
+        "vars": 1305,
+        "clauses": 3223,
+        "gen_sec": 0.001,
+        "solve_sec": 0.064,
+        "chk_sec": 0.0,
+        "total_sec": 0.065,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=91 misses=6<=6"
+      },
+      {
+        "label": "codex_p1_h_123_r3_k3",
+        "vars": 1072,
+        "clauses": 3488,
+        "gen_sec": 0.002,
+        "solve_sec": 0.008,
+        "chk_sec": 0.0,
+        "total_sec": 0.009,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=75 misses=3<=3"
+      },
+      {
+        "label": "codex_p1_h_123_r4_k6",
+        "vars": 2111,
+        "clauses": 6103,
+        "gen_sec": 0.002,
+        "solve_sec": 0.064,
+        "chk_sec": 0.0,
+        "total_sec": 0.066,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=108 misses=6<=6"
+      },
+      {
+        "label": "codex_p1_h_1234_r2_k2",
+        "vars": 825,
+        "clauses": 3170,
+        "gen_sec": 0.002,
+        "solve_sec": 0.003,
+        "chk_sec": 0.0,
+        "total_sec": 0.005,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=61 misses=2<=2"
+      },
+      {
+        "label": "codex_p1_h_234_r4_k2",
+        "vars": 1734,
+        "clauses": 7882,
+        "gen_sec": 0.005,
+        "solve_sec": 0.007,
+        "chk_sec": 0.0,
+        "total_sec": 0.012,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=127 misses=2<=2"
+      }
+    ]
+  },
+  {
+    "encoder": "neon_p1",
+    "family": "density_miss",
+    "soundness_passed": true,
+    "soundness_pass_count": 4,
+    "soundness_total": 4,
+    "heldout_solved": 5,
+    "heldout_total": 5,
+    "heldout_sum_sec": 0.074,
+    "heldout_geomean_sec": 0.011,
+    "soundness": [
+      {
+        "label": "neon_p1_s_12_r1_k0",
+        "vars": 50,
+        "clauses": 187,
+        "gen_sec": 0.0,
+        "solve_sec": 0.001,
+        "chk_sec": 0.0,
+        "total_sec": 0.002,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=19 misses=0<=0"
+      },
+      {
+        "label": "neon_p1_s_12_r2_k1",
+        "vars": 171,
+        "clauses": 731,
+        "gen_sec": 0.0,
+        "solve_sec": 0.003,
+        "chk_sec": 0.002,
+        "total_sec": 0.006,
+        "blrat_bytes": 6603,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "neon_p1_s_123_r2_k1",
+        "vars": 279,
+        "clauses": 1658,
+        "gen_sec": 0.001,
+        "solve_sec": 0.003,
+        "chk_sec": 0.002,
+        "total_sec": 0.006,
+        "blrat_bytes": 9607,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "neon_p1_s_123_r2_k2",
+        "vars": 334,
+        "clauses": 1820,
+        "gen_sec": 0.001,
+        "solve_sec": 0.003,
+        "chk_sec": 0.0,
+        "total_sec": 0.004,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=48 misses=2<=2"
+      }
+    ],
+    "heldout": [
+      {
+        "label": "neon_p1_h_12_r4_k6",
+        "vars": 745,
+        "clauses": 3260,
+        "gen_sec": 0.002,
+        "solve_sec": 0.016,
+        "chk_sec": 0.0,
+        "total_sec": 0.017,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=91 misses=6<=6"
+      },
+      {
+        "label": "neon_p1_h_123_r3_k3",
+        "vars": 649,
+        "clauses": 3562,
+        "gen_sec": 0.001,
+        "solve_sec": 0.003,
+        "chk_sec": 0.0,
+        "total_sec": 0.005,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=75 misses=3<=3"
+      },
+      {
+        "label": "neon_p1_h_123_r4_k6",
+        "vars": 1189,
+        "clauses": 6550,
+        "gen_sec": 0.002,
+        "solve_sec": 0.033,
+        "chk_sec": 0.0,
+        "total_sec": 0.035,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=108 misses=6<=6"
+      },
+      {
+        "label": "neon_p1_h_1234_r2_k2",
+        "vars": 491,
+        "clauses": 3527,
+        "gen_sec": 0.001,
+        "solve_sec": 0.004,
+        "chk_sec": 0.0,
+        "total_sec": 0.005,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=61 misses=2<=2"
+      },
+      {
+        "label": "neon_p1_h_234_r4_k2",
+        "vars": 949,
+        "clauses": 8778,
+        "gen_sec": 0.004,
+        "solve_sec": 0.008,
+        "chk_sec": 0.0,
+        "total_sec": 0.012,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=127 misses=1<=2"
+      }
+    ]
+  },
+  {
+    "encoder": "ctrl_claude_synth",
+    "family": "density_miss",
+    "soundness_passed": true,
+    "soundness_pass_count": 4,
+    "soundness_total": 4,
+    "heldout_solved": 5,
+    "heldout_total": 5,
+    "heldout_sum_sec": 0.118,
+    "heldout_geomean_sec": 0.016,
+    "soundness": [
+      {
+        "label": "ctrl_claude_synth_s_12_r1_k0",
+        "vars": 50,
+        "clauses": 224,
+        "gen_sec": 0.001,
+        "solve_sec": 0.001,
+        "chk_sec": 0.0,
+        "total_sec": 0.002,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=19 misses=0<=0"
+      },
+      {
+        "label": "ctrl_claude_synth_s_12_r2_k1",
+        "vars": 214,
+        "clauses": 856,
+        "gen_sec": 0.002,
+        "solve_sec": 0.003,
+        "chk_sec": 0.002,
+        "total_sec": 0.007,
+        "blrat_bytes": 6121,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "ctrl_claude_synth_s_123_r2_k1",
+        "vars": 363,
+        "clauses": 1922,
+        "gen_sec": 0.003,
+        "solve_sec": 0.003,
+        "chk_sec": 0.003,
+        "total_sec": 0.009,
+        "blrat_bytes": 11313,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "ctrl_claude_synth_s_123_r2_k2",
+        "vars": 400,
+        "clauses": 2013,
+        "gen_sec": 0.003,
+        "solve_sec": 0.003,
+        "chk_sec": 0.0,
+        "total_sec": 0.006,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=48 misses=2<=2"
+      }
+    ],
+    "heldout": [
+      {
+        "label": "ctrl_claude_synth_h_12_r4_k6",
+        "vars": 833,
+        "clauses": 3352,
+        "gen_sec": 0.004,
+        "solve_sec": 0.008,
+        "chk_sec": 0.0,
+        "total_sec": 0.011,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=91 misses=6<=6"
+      },
+      {
+        "label": "ctrl_claude_synth_h_123_r3_k3",
+        "vars": 749,
+        "clauses": 3806,
+        "gen_sec": 0.004,
+        "solve_sec": 0.003,
+        "chk_sec": 0.0,
+        "total_sec": 0.008,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=75 misses=3<=3"
+      },
+      {
+        "label": "ctrl_claude_synth_h_123_r4_k6",
+        "vars": 1331,
+        "clauses": 6732,
+        "gen_sec": 0.007,
+        "solve_sec": 0.064,
+        "chk_sec": 0.0,
+        "total_sec": 0.071,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=108 misses=6<=6"
+      },
+      {
+        "label": "ctrl_claude_synth_h_1234_r2_k2",
+        "vars": 585,
+        "clauses": 3849,
+        "gen_sec": 0.005,
+        "solve_sec": 0.003,
+        "chk_sec": 0.0,
+        "total_sec": 0.009,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=61 misses=2<=2"
+      },
+      {
+        "label": "ctrl_claude_synth_h_234_r4_k2",
+        "vars": 1202,
+        "clauses": 9458,
+        "gen_sec": 0.012,
+        "solve_sec": 0.008,
+        "chk_sec": 0.0,
+        "total_sec": 0.019,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=127 misses=2<=2"
+      }
+    ]
+  },
+  {
+    "encoder": "tri_claude_synth",
+    "family": "density_miss",
+    "soundness_passed": true,
+    "soundness_pass_count": 4,
+    "soundness_total": 4,
+    "heldout_solved": 5,
+    "heldout_total": 5,
+    "heldout_sum_sec": 0.11,
+    "heldout_geomean_sec": 0.017,
+    "soundness": [
+      {
+        "label": "tri_claude_synth_s_12_r1_k0",
+        "vars": 52,
+        "clauses": 212,
+        "gen_sec": 0.001,
+        "solve_sec": 0.001,
+        "chk_sec": 0.0,
+        "total_sec": 0.002,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=19 misses=0<=0"
+      },
+      {
+        "label": "tri_claude_synth_s_12_r2_k1",
+        "vars": 198,
+        "clauses": 751,
+        "gen_sec": 0.001,
+        "solve_sec": 0.003,
+        "chk_sec": 0.002,
+        "total_sec": 0.007,
+        "blrat_bytes": 11191,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "tri_claude_synth_s_123_r2_k1",
+        "vars": 373,
+        "clauses": 1616,
+        "gen_sec": 0.002,
+        "solve_sec": 0.008,
+        "chk_sec": 0.003,
+        "total_sec": 0.013,
+        "blrat_bytes": 20853,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "tri_claude_synth_s_123_r2_k2",
+        "vars": 428,
+        "clauses": 1778,
+        "gen_sec": 0.002,
+        "solve_sec": 0.003,
+        "chk_sec": 0.0,
+        "total_sec": 0.006,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=48 misses=2<=2"
+      }
+    ],
+    "heldout": [
+      {
+        "label": "tri_claude_synth_h_12_r4_k6",
+        "vars": 847,
+        "clauses": 3434,
+        "gen_sec": 0.006,
+        "solve_sec": 0.032,
+        "chk_sec": 0.0,
+        "total_sec": 0.038,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=91 misses=6<=6"
+      },
+      {
+        "label": "tri_claude_synth_h_123_r3_k3",
+        "vars": 808,
+        "clauses": 3488,
+        "gen_sec": 0.004,
+        "solve_sec": 0.003,
+        "chk_sec": 0.0,
+        "total_sec": 0.007,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=75 misses=3<=3"
+      },
+      {
+        "label": "tri_claude_synth_h_123_r4_k6",
+        "vars": 1442,
+        "clauses": 6453,
+        "gen_sec": 0.007,
+        "solve_sec": 0.032,
+        "chk_sec": 0.0,
+        "total_sec": 0.038,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=108 misses=6<=6"
+      },
+      {
+        "label": "tri_claude_synth_h_1234_r2_k2",
+        "vars": 693,
+        "clauses": 3219,
+        "gen_sec": 0.005,
+        "solve_sec": 0.003,
+        "chk_sec": 0.0,
+        "total_sec": 0.008,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=61 misses=2<=2"
+      },
+      {
+        "label": "tri_claude_synth_h_234_r4_k2",
+        "vars": 1415,
+        "clauses": 7646,
+        "gen_sec": 0.011,
+        "solve_sec": 0.008,
+        "chk_sec": 0.0,
+        "total_sec": 0.019,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID density_miss |U|=127 misses=2<=2"
+      }
+    ]
+  }
+]

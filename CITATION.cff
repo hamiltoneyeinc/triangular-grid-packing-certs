@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Improved Machine-Checked Bounds for (2,3)-Packing and 2-Quasi-Packing Colorings of the Infinite Triangular Grid"
+message: "If you use these proof certificates, periodic coloring witnesses, or verification scripts, please cite this work."
+type: software
+authors:
+  - family-names: "Hamilton"
+    given-names: "Christopher"
+    email: "christopherhamiltonresearch@gmail.com"
+license: MIT
+keywords:
+  - packing coloring
+  - quasi-packing coloring
+  - triangular grid
+  - SAT solving
+  - LRAT proof certificates
+  - cube-and-conquer
+  - cake_lpr
+  - formal verification
+version: "1.0.0"
+date-released: "2026-11-26"
+repository-code: "https://github.com/hamiltoneyeinc/triangular-grid-packing-certs"
+doi: "10.5281/zenodo.24570796"

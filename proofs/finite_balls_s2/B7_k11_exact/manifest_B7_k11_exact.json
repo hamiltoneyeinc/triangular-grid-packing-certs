@@ -1,0 +1,1169 @@
+{
+  "theorem": "chi_{S_2}(B_7^T(0)) = 12 (unpinned B_7 k=11 UNSAT via 37-leaf C&C + verified B_7 k=12 witness)",
+  "base_cnf": "base_B7_k11_unpinned.cnf",
+  "base_cnf_sha256": "7d82c6e641f80debac2911dfbcd5457bc07c13dec0cd7b979776f07c7313ea3c",
+  "cover_tautology": {
+    "cnf": "cover_tautology.cnf",
+    "blrat": "cover_tautology.blrat",
+    "blrat_bytes": 17448,
+    "blrat_sha256": "e69215f665c94054faf9b2d9fd3f0a62949795a30a29bf83cba30b65697454da",
+    "solve_sec": 0.008,
+    "check_sec": 0.02,
+    "cake_ok": true,
+    "cake_out": "s VERIFIED UNSAT"
+  },
+  "leaf_count": 37,
+  "total_solve_sec": 1237.65,
+  "total_cake_check_sec": 179.09,
+  "total_raw_blrat_bytes": 6947410517,
+  "total_gz_bytes": 2630361209,
+  "leaves": [
+    {
+      "leaf_id": 1,
+      "cid": "0,0=1",
+      "cube": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "lits": [
+        1
+      ],
+      "proof_file": "proofs/leaf_0001.blrat.gz",
+      "raw_blrat_bytes": 16627,
+      "raw_blrat_sha256": "cfa9b9e6b67b79a02538d34f696453ca734496b6e0626d67c4e62e6ba576282d",
+      "gz_bytes": 9746,
+      "solve_sec": 0.01,
+      "check_sec": 0.02,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0001.blrat.gz",
+      "gz_sha256": "a5e22f0188b0857ff57de6f467fec3e6df157530ed1ee4553a4671b4e7823d64",
+      "cnf_sha256": "d694d63d81a80c41af1a7c0541576cfeea2773a0fe48ce73e3fb2a606a9efba6"
+    },
+    {
+      "leaf_id": 3,
+      "cid": "0,0=2_1,0=3",
+      "cube": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          3
+        ]
+      ],
+      "lits": [
+        2,
+        69
+      ],
+      "proof_file": "proofs/leaf_0003.blrat.gz",
+      "raw_blrat_bytes": 409531916,
+      "raw_blrat_sha256": "02fdbc1dda695b1ad4ad605997d6f87d1d95a5ecd99f4f2024d187d7e0da634e",
+      "gz_bytes": 154601296,
+      "solve_sec": 61.92,
+      "check_sec": 9.84,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0003.blrat.gz",
+      "gz_sha256": "b4453bc7658f5ebf5f9ce74e17b98e358cdd642b2acfad4e495b7e16324c79db",
+      "cnf_sha256": "1e3690bd9b799d2cf67245b024cf3389439286628583ea0e2ba5bfd87140d120"
+    },
+    {
+      "leaf_id": 4,
+      "cid": "0,0=2_1,0=4",
+      "cube": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          4
+        ]
+      ],
+      "lits": [
+        2,
+        70
+      ],
+      "proof_file": "proofs/leaf_0004.blrat.gz",
+      "raw_blrat_bytes": 108283360,
+      "raw_blrat_sha256": "e60562cb4c0d21200c16475e3bfd9f49dffa72daf05e8c3b498df957b675746d",
+      "gz_bytes": 43667868,
+      "solve_sec": 14.83,
+      "check_sec": 3.19,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0004.blrat.gz",
+      "gz_sha256": "678089d0899d73424ec677b6b20fa255d3dc7f97eb413bfd235ea8709a670fa1",
+      "cnf_sha256": "2902ca39eb3f5d62f80c0728fa3662b698bdb9e01708f2f586dde5faa84fa0b7"
+    },
+    {
+      "leaf_id": 5,
+      "cid": "0,0=2_1,0=5",
+      "cube": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          5
+        ]
+      ],
+      "lits": [
+        2,
+        71
+      ],
+      "proof_file": "proofs/leaf_0005.blrat.gz",
+      "raw_blrat_bytes": 93248602,
+      "raw_blrat_sha256": "a368a30ecb3709db1a07b7af7598e10e723a23990674429906570144d0eb81f5",
+      "gz_bytes": 35465561,
+      "solve_sec": 12.79,
+      "check_sec": 2.59,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0005.blrat.gz",
+      "gz_sha256": "7dcb623371d1677ccc766fd51e6a2fc845c9f8c930af9d51dc8ca67ca08c6682",
+      "cnf_sha256": "67986032471966cb2af2d9bd39cfbc76811ce33c2c04b36eccebf9df0ca8a0e6"
+    },
+    {
+      "leaf_id": 6,
+      "cid": "0,0=2_1,0=6",
+      "cube": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          6
+        ]
+      ],
+      "lits": [
+        2,
+        72
+      ],
+      "proof_file": "proofs/leaf_0006.blrat.gz",
+      "raw_blrat_bytes": 196859354,
+      "raw_blrat_sha256": "7dd864bec5dcb228a0d03fd985b867493b4b7e07bafd17ceee53fe36ce0a6e22",
+      "gz_bytes": 75903451,
+      "solve_sec": 28.58,
+      "check_sec": 5.04,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0006.blrat.gz",
+      "gz_sha256": "f7d1a8e01d7989c00df7e82a482b0ac75c011813c868bf95da09a813e784b30a",
+      "cnf_sha256": "8351e99a73c8dfd66d6ac8e5634e2103181c930e9b0e8f7e277c430fc0122fa3"
+    },
+    {
+      "leaf_id": 7,
+      "cid": "0,0=2_1,0=7",
+      "cube": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          7
+        ]
+      ],
+      "lits": [
+        2,
+        73
+      ],
+      "proof_file": "proofs/leaf_0007.blrat.gz",
+      "raw_blrat_bytes": 275605709,
+      "raw_blrat_sha256": "aa89ebff3fb7b940fea408108ce7646ba176495cdf964be30eab4df1cdde7c4e",
+      "gz_bytes": 104450165,
+      "solve_sec": 44.79,
+      "check_sec": 7.49,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0007.blrat.gz",
+      "gz_sha256": "ead6b8b800dc32ad474b068be41cec1990ef632f6cb07336bf9b74b00e50d0c4",
+      "cnf_sha256": "0d3af00452e241e18b36218712ce636dd3b0ed5c1ad346065175c65941cdf97c"
+    },
+    {
+      "leaf_id": 8,
+      "cid": "0,0=2_1,0=8",
+      "cube": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          8
+        ]
+      ],
+      "lits": [
+        2,
+        74
+      ],
+      "proof_file": "proofs/leaf_0008.blrat.gz",
+      "raw_blrat_bytes": 301278976,
+      "raw_blrat_sha256": "397d62155ca4dbbf94ab2825758eab59f91f5102415791863da85e8e237cab38",
+      "gz_bytes": 112155724,
+      "solve_sec": 47.92,
+      "check_sec": 8.02,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0008.blrat.gz",
+      "gz_sha256": "d0808c0e3783d90cf53f20d44a38d7653ce6b3db8248a892e2570e2b4846a26a",
+      "cnf_sha256": "6bd586de0714b738b777842aedbe827bec55ba5664632375b13527f656efb253"
+    },
+    {
+      "leaf_id": 9,
+      "cid": "0,0=2_1,0=9",
+      "cube": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          9
+        ]
+      ],
+      "lits": [
+        2,
+        75
+      ],
+      "proof_file": "proofs/leaf_0009.blrat.gz",
+      "raw_blrat_bytes": 288525439,
+      "raw_blrat_sha256": "2ea236b5b1ca6253e005700b67c61acbb13ccf19d9e27caa273491bb9ad7cf90",
+      "gz_bytes": 107758340,
+      "solve_sec": 58.41,
+      "check_sec": 7.39,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0009.blrat.gz",
+      "gz_sha256": "0d2777815e07b4f038b4206314700a9ae611ba8105438be0bf738f6ef1e4d225",
+      "cnf_sha256": "0dc4e8457ab332a315b1399702992da37ff3300f5ec060ba76b297cbe8dd4e00"
+    },
+    {
+      "leaf_id": 10,
+      "cid": "0,0=2_1,0=10",
+      "cube": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          10
+        ]
+      ],
+      "lits": [
+        2,
+        76
+      ],
+      "proof_file": "proofs/leaf_0010.blrat.gz",
+      "raw_blrat_bytes": 237756372,
+      "raw_blrat_sha256": "af83ba361e2f3016e78b0adcfb2d46f2786eecde5c565607f95e53001337cb49",
+      "gz_bytes": 93442040,
+      "solve_sec": 32.08,
+      "check_sec": 6.6,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0010.blrat.gz",
+      "gz_sha256": "103979d98a4ba7c5765e2401350697adaa5540d350e8c5ce883e9837bcdba8bd",
+      "cnf_sha256": "cb2af69fa8f999da2c8ef766e9fa05a231438b00dd990e88a964f86abbfedf06"
+    },
+    {
+      "leaf_id": 11,
+      "cid": "0,0=2_1,0=11",
+      "cube": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          11
+        ]
+      ],
+      "lits": [
+        2,
+        77
+      ],
+      "proof_file": "proofs/leaf_0011.blrat.gz",
+      "raw_blrat_bytes": 16191,
+      "raw_blrat_sha256": "14a4802619f477b8ab413571e76ff64d09731d6f65985756bd34ca166653ee83",
+      "gz_bytes": 9403,
+      "solve_sec": 0.01,
+      "check_sec": 0.02,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0011.blrat.gz",
+      "gz_sha256": "d889787d9449f77ccb85f91cf77cf7993fca52ea66205187799f640f209748be",
+      "cnf_sha256": "e18f33cdd173a6a6efb7450f73a5b26c09cbc7572e3108b0922e78b65329d2c7"
+    },
+    {
+      "leaf_id": 12,
+      "cid": "0,0=3_1,0=1",
+      "cube": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "lits": [
+        3,
+        67
+      ],
+      "proof_file": "proofs/leaf_0012.blrat.gz",
+      "raw_blrat_bytes": 515161730,
+      "raw_blrat_sha256": "f629541c2f76f763c701ca082ff163ae7808b5cf9a25cecbba6da78625abe43a",
+      "gz_bytes": 189155879,
+      "solve_sec": 105.35,
+      "check_sec": 12.28,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0012.blrat.gz",
+      "gz_sha256": "31855df256c0c83a23d0fd0121ec1157cef6fa6c2e518b6e2fb9e58c82cb4ef0",
+      "cnf_sha256": "062f7285ea68cf610889375acaed623895de5c4d018277b657f9ffd8241e3894"
+    },
+    {
+      "leaf_id": 13,
+      "cid": "0,0=3_1,0=2",
+      "cube": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "lits": [
+        3,
+        68
+      ],
+      "proof_file": "proofs/leaf_0013.blrat.gz",
+      "raw_blrat_bytes": 497812667,
+      "raw_blrat_sha256": "d32806651d3a508d1f4351274ba590f41c295d91ea900811783345c134d824e7",
+      "gz_bytes": 183522563,
+      "solve_sec": 62.86,
+      "check_sec": 12.14,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0013.blrat.gz",
+      "gz_sha256": "1d0ae27694ec173048053ef68f46f63c8045bb54fb7276d0b6ea72a554ef4e0c",
+      "cnf_sha256": "10390effbb6c63dc573035f48a426613f7a8cb1f87b5038995dc3800aa275361"
+    },
+    {
+      "leaf_id": 14,
+      "cid": "0,0=3_1,0=4",
+      "cube": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          0,
+          4
+        ]
+      ],
+      "lits": [
+        3,
+        70
+      ],
+      "proof_file": "proofs/leaf_0014.blrat.gz",
+      "raw_blrat_bytes": 11161998,
+      "raw_blrat_sha256": "5728e166fe733f1ad82a61713659cfeae45b3aa4e04b6910cd49fa25ae4a0e3a",
+      "gz_bytes": 4346463,
+      "solve_sec": 1.44,
+      "check_sec": 0.33,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0014.blrat.gz",
+      "gz_sha256": "44e7f3c118cec916734a63e34e2b10b4f924e7ed66ede95daa9f2c78d4f51b60",
+      "cnf_sha256": "87f68197209495600698e2b54c0aef0e3da173ad35a50b380b43a5977b92adb5"
+    },
+    {
+      "leaf_id": 15,
+      "cid": "0,0=3_1,0=5",
+      "cube": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          0,
+          5
+        ]
+      ],
+      "lits": [
+        3,
+        71
+      ],
+      "proof_file": "proofs/leaf_0015.blrat.gz",
+      "raw_blrat_bytes": 22719378,
+      "raw_blrat_sha256": "1e43c6edac4f368db00972fc4c4f1dd1f3df0e23485d657ab396096dfe503843",
+      "gz_bytes": 8314752,
+      "solve_sec": 2.94,
+      "check_sec": 0.64,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0015.blrat.gz",
+      "gz_sha256": "07c070ca534e3eebfbdf98bc3cdde4c28ef6cb573a837538df84299142c816a2",
+      "cnf_sha256": "1a1a48aa0dc1278cf4174b36ff62d1ab4ff8b586a5c4b160a6c98a6fbf78d937"
+    },
+    {
+      "leaf_id": 16,
+      "cid": "0,0=3_1,0=6",
+      "cube": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          0,
+          6
+        ]
+      ],
+      "lits": [
+        3,
+        72
+      ],
+      "proof_file": "proofs/leaf_0016.blrat.gz",
+      "raw_blrat_bytes": 52420581,
+      "raw_blrat_sha256": "ebfbae4e1d19cd6de5d8e0c3a0c64bdaa3ec0e06d24776615e53e17db52cb5ad",
+      "gz_bytes": 20085872,
+      "solve_sec": 7.19,
+      "check_sec": 1.48,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0016.blrat.gz",
+      "gz_sha256": "ab04a9b4e7148708d9c8ac70effa658befcda7b5376f44c0808a9a6a1c5d05c9",
+      "cnf_sha256": "4edbfbcecc292fd4f4037822585035d461be7829141ecaf9681905886474dfe5"
+    },
+    {
+      "leaf_id": 17,
+      "cid": "0,0=3_1,0=7",
+      "cube": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          0,
+          7
+        ]
+      ],
+      "lits": [
+        3,
+        73
+      ],
+      "proof_file": "proofs/leaf_0017.blrat.gz",
+      "raw_blrat_bytes": 70121108,
+      "raw_blrat_sha256": "6788a08d951e08595f7cc2e337bc71cff79f5fab0ddb37f003ef927009db616e",
+      "gz_bytes": 27195957,
+      "solve_sec": 9.68,
+      "check_sec": 1.92,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0017.blrat.gz",
+      "gz_sha256": "0ff3322e979a3edb8ccdd76b85f2acc7be9ad86637ffb11353fa7d1be84378d5",
+      "cnf_sha256": "88194d5e6e44934f8b5eacc351d888f1c964ed214226fdb593a14e07effb6c2a"
+    },
+    {
+      "leaf_id": 18,
+      "cid": "0,0=3_1,0=8",
+      "cube": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          0,
+          8
+        ]
+      ],
+      "lits": [
+        3,
+        74
+      ],
+      "proof_file": "proofs/leaf_0018.blrat.gz",
+      "raw_blrat_bytes": 75418987,
+      "raw_blrat_sha256": "d9e71847b8fa0709220614fad7d14d50efe345ec54cbcc88c7c8114cdc4cc8e3",
+      "gz_bytes": 29361984,
+      "solve_sec": 10.14,
+      "check_sec": 2.03,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0018.blrat.gz",
+      "gz_sha256": "6e7d63d1374f9453e6a6084bc48d704dbaebb40bcf296316645f7d7f8cc15dec",
+      "cnf_sha256": "bcd566dad6592c7b911ab1cb605e4b81b14db40232c3f5a2da6cd24f944aed78"
+    },
+    {
+      "leaf_id": 19,
+      "cid": "0,0=3_1,0=9",
+      "cube": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          0,
+          9
+        ]
+      ],
+      "lits": [
+        3,
+        75
+      ],
+      "proof_file": "proofs/leaf_0019.blrat.gz",
+      "raw_blrat_bytes": 82630442,
+      "raw_blrat_sha256": "37bfb906fa7b10aae9a94ffd4e3e14dd3d345c378051c77b6021999e977fded8",
+      "gz_bytes": 31920269,
+      "solve_sec": 10.82,
+      "check_sec": 2.15,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0019.blrat.gz",
+      "gz_sha256": "1c95d22e4c2292273fb869e27c4ccf1d134379843f483198db79d53623403c32",
+      "cnf_sha256": "0e308650b41324c8e05b7e1e48a653ff78d83af9ec80a9f698dcdb9a35e37680"
+    },
+    {
+      "leaf_id": 20,
+      "cid": "0,0=3_1,0=10",
+      "cube": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          0,
+          10
+        ]
+      ],
+      "lits": [
+        3,
+        76
+      ],
+      "proof_file": "proofs/leaf_0020.blrat.gz",
+      "raw_blrat_bytes": 63593968,
+      "raw_blrat_sha256": "1936b4758ada922da2664c5a772da2a09c35d97b6ae36304ea083270c90221ac",
+      "gz_bytes": 24925401,
+      "solve_sec": 7.82,
+      "check_sec": 1.73,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0020.blrat.gz",
+      "gz_sha256": "9d8eda77c171930ab1ab8356815707f7fffe06dd83726f76a1c824572767f7fb",
+      "cnf_sha256": "c39706da852b03147ed7af4909f1a65677b143a964b21a8e157ed8250c93c313"
+    },
+    {
+      "leaf_id": 21,
+      "cid": "0,0=3_1,0=11",
+      "cube": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          0,
+          11
+        ]
+      ],
+      "lits": [
+        3,
+        77
+      ],
+      "proof_file": "proofs/leaf_0021.blrat.gz",
+      "raw_blrat_bytes": 16191,
+      "raw_blrat_sha256": "14a4802619f477b8ab413571e76ff64d09731d6f65985756bd34ca166653ee83",
+      "gz_bytes": 9403,
+      "solve_sec": 0.01,
+      "check_sec": 0.03,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0021.blrat.gz",
+      "gz_sha256": "a873117919f9cd015d0798b9e60b93c2eef944ff6d85c4f74fa02c6cc2062f92",
+      "cnf_sha256": "981088c8766929ca34ccb81b7a4344ea0c50e8e6d858e96168d7a2c7a64cf932"
+    },
+    {
+      "leaf_id": 22,
+      "cid": "0,0=4",
+      "cube": [
+        [
+          0,
+          0,
+          4
+        ]
+      ],
+      "lits": [
+        4
+      ],
+      "proof_file": "proofs/leaf_0022.blrat.gz",
+      "raw_blrat_bytes": 217771278,
+      "raw_blrat_sha256": "aab9216dd96bc280ee9b45b2362c40bd03583eb96d8ba24656ad71c73bad065b",
+      "gz_bytes": 85429961,
+      "solve_sec": 28.35,
+      "check_sec": 5.25,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0022.blrat.gz",
+      "gz_sha256": "5b0d12eab28d50bb8ad2b31476b8823ce0f854e28758bb98b710c107eafeca2d",
+      "cnf_sha256": "1f7fb1ec5ca1a6f662337a8d42680580f809ccd271985182c6f4d06e81146bc8"
+    },
+    {
+      "leaf_id": 23,
+      "cid": "0,0=5",
+      "cube": [
+        [
+          0,
+          0,
+          5
+        ]
+      ],
+      "lits": [
+        5
+      ],
+      "proof_file": "proofs/leaf_0023.blrat.gz",
+      "raw_blrat_bytes": 126927354,
+      "raw_blrat_sha256": "9b97d8b3560eab3d72c4102de1c427cb27f884d60c698beb7ef25be3a7360fac",
+      "gz_bytes": 48264169,
+      "solve_sec": 17.5,
+      "check_sec": 3.43,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0023.blrat.gz",
+      "gz_sha256": "c63e8d6f6073f7633fb5a7eab72f3e20c7d29bcdf72ae3ecf5621db748c5c9e7",
+      "cnf_sha256": "06862ce254e9da614b1bb8a3aa2169ccaf7eb233d73e67a962ebf3553d65d1fa"
+    },
+    {
+      "leaf_id": 24,
+      "cid": "0,0=6",
+      "cube": [
+        [
+          0,
+          0,
+          6
+        ]
+      ],
+      "lits": [
+        6
+      ],
+      "proof_file": "proofs/leaf_0024.blrat.gz",
+      "raw_blrat_bytes": 160688354,
+      "raw_blrat_sha256": "d8e79ee7058f6238b2461f355462542c0e0dcc5757291012f9018e502e847dfb",
+      "gz_bytes": 61719677,
+      "solve_sec": 23.01,
+      "check_sec": 4.27,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0024.blrat.gz",
+      "gz_sha256": "b426ae37387e74e9acf448d4070b25241d13ebc40bafdbade0a5bf6c6ab53237",
+      "cnf_sha256": "294a88f974e538395e7dfee924b6a9b21afa04f988382bcd392b86dd80e0183b"
+    },
+    {
+      "leaf_id": 25,
+      "cid": "0,0=7",
+      "cube": [
+        [
+          0,
+          0,
+          7
+        ]
+      ],
+      "lits": [
+        7
+      ],
+      "proof_file": "proofs/leaf_0025.blrat.gz",
+      "raw_blrat_bytes": 255506792,
+      "raw_blrat_sha256": "c7a90375b6c3c2fe7325883bbf06b74b5412e40657f0fcbd2b33063e633316c9",
+      "gz_bytes": 97346921,
+      "solve_sec": 54.19,
+      "check_sec": 6.5,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0025.blrat.gz",
+      "gz_sha256": "435ab68ac96bd804bf450e48585d3c79e26c766db492fd329a93fec4abd579b6",
+      "cnf_sha256": "a475180572268edecfbc9596a391cf5e955404b329eb35fcb2b107ac003004cc"
+    },
+    {
+      "leaf_id": 26,
+      "cid": "0,0=8",
+      "cube": [
+        [
+          0,
+          0,
+          8
+        ]
+      ],
+      "lits": [
+        8
+      ],
+      "proof_file": "proofs/leaf_0026.blrat.gz",
+      "raw_blrat_bytes": 386375197,
+      "raw_blrat_sha256": "a22d097c8240000519ec546bac4723f81f3b4761b8d28bc38d5aa84a58f6a284",
+      "gz_bytes": 145655904,
+      "solve_sec": 113.31,
+      "check_sec": 9.7,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0026.blrat.gz",
+      "gz_sha256": "ebd4c7adaa91090204a2b31d8e730266d81b57205da86f2320e6848b0ddde889",
+      "cnf_sha256": "3733a417b6f9ae7a01b98444ee2f3c38cba19f28944d0d1912ee2f6fc429db24"
+    },
+    {
+      "leaf_id": 27,
+      "cid": "0,0=9",
+      "cube": [
+        [
+          0,
+          0,
+          9
+        ]
+      ],
+      "lits": [
+        9
+      ],
+      "proof_file": "proofs/leaf_0027.blrat.gz",
+      "raw_blrat_bytes": 325061307,
+      "raw_blrat_sha256": "2fcdaeb6578bfae1237f06437e38caff4c6e38a5a047f662ce51bf0cd85f431c",
+      "gz_bytes": 122822152,
+      "solve_sec": 92.58,
+      "check_sec": 8.24,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0027.blrat.gz",
+      "gz_sha256": "d0023693fb0da768b2b56794903c18f03c47c7d0e691d3f645255b960231d11f",
+      "cnf_sha256": "0928e26f108724b8816b07e24456f0bca792b3deb4ec197a2e504a0c95a10da3"
+    },
+    {
+      "leaf_id": 28,
+      "cid": "0,0=10",
+      "cube": [
+        [
+          0,
+          0,
+          10
+        ]
+      ],
+      "lits": [
+        10
+      ],
+      "proof_file": "proofs/leaf_0028.blrat.gz",
+      "raw_blrat_bytes": 337480226,
+      "raw_blrat_sha256": "38367f271a8f48af3def8bd3f783bb3abc6b8b41e252ddb93b6a0144dc27013e",
+      "gz_bytes": 127430251,
+      "solve_sec": 89.22,
+      "check_sec": 9.39,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0028.blrat.gz",
+      "gz_sha256": "b4a71a90d6bf47b4e948f5dd3abb87d38657e78abae837e11e89ad3bc21f6a44",
+      "cnf_sha256": "7ab53111594d016c3c2af6ddb49558e245ee4fd868a3c7ed00e5af211f62161a"
+    },
+    {
+      "leaf_id": 29,
+      "cid": "0,0=11",
+      "cube": [
+        [
+          0,
+          0,
+          11
+        ]
+      ],
+      "lits": [
+        11
+      ],
+      "proof_file": "proofs/leaf_0029.blrat.gz",
+      "raw_blrat_bytes": 344906212,
+      "raw_blrat_sha256": "23f358adaecf8062ddefbf4630cce6f486dbffd3d751c586a65d6821588aea6a",
+      "gz_bytes": 129675766,
+      "solve_sec": 72.77,
+      "check_sec": 9.0,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0029.blrat.gz",
+      "gz_sha256": "af0430f8cfe280b0fb9a162b874fd7df3cfb09c4733ae88c14cc6d0b991d5539",
+      "cnf_sha256": "c981898f5f8698df3af53c7ed4ba2dee75364748c60c30f1c2b59730376cd104"
+    },
+    {
+      "leaf_id": 30,
+      "cid": "0,0=2_1,0=1_0,1=3",
+      "cube": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "lits": [
+        2,
+        67,
+        47
+      ],
+      "proof_file": "proofs/leaf_0030.blrat.gz",
+      "raw_blrat_bytes": 472891001,
+      "raw_blrat_sha256": "c6f414365318f7715b987eb8d89fd9c67903b0b72c679c6828a30fd621b11019",
+      "gz_bytes": 172553676,
+      "solve_sec": 89.41,
+      "check_sec": 11.06,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0030.blrat.gz",
+      "gz_sha256": "d20cef5a94222fcc73e63a47b48bdda1f15d153d9fcbc711be2db29c825b846a",
+      "cnf_sha256": "2a6a4a7bd4afacc5ebf4effd07a226423b90a97fd188ddfc5d38092d5ce9e8e8"
+    },
+    {
+      "leaf_id": 31,
+      "cid": "0,0=2_1,0=1_0,1=4",
+      "cube": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          4
+        ]
+      ],
+      "lits": [
+        2,
+        67,
+        48
+      ],
+      "proof_file": "proofs/leaf_0031.blrat.gz",
+      "raw_blrat_bytes": 181483361,
+      "raw_blrat_sha256": "4a2dbb67ef7effc6b0344dad5a016700b80ab77ba7bac1279000b7e03c10052f",
+      "gz_bytes": 70720989,
+      "solve_sec": 23.93,
+      "check_sec": 4.54,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0031.blrat.gz",
+      "gz_sha256": "066ce55095ab6ea035ba0983e9f40a8276b1f535e1a576d6485888720aa53ad1",
+      "cnf_sha256": "86b4c615c04744aca37373752cb71d87023bda6824519906375b367814fab145"
+    },
+    {
+      "leaf_id": 32,
+      "cid": "0,0=2_1,0=1_0,1=5",
+      "cube": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          5
+        ]
+      ],
+      "lits": [
+        2,
+        67,
+        49
+      ],
+      "proof_file": "proofs/leaf_0032.blrat.gz",
+      "raw_blrat_bytes": 83807420,
+      "raw_blrat_sha256": "cf8f0ca6142064e0abae850e21466d099e8ce6fd1d5f2f743d8941e6ccaec8f1",
+      "gz_bytes": 31787364,
+      "solve_sec": 11.47,
+      "check_sec": 2.36,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0032.blrat.gz",
+      "gz_sha256": "15e485b37c62c5a4c2b5a88d139be1ebe467fed316f5f2a4d8b8e4e4b41bbc3b",
+      "cnf_sha256": "497e25d85939e9baa247437a59dec332e265b1a987678d4bfc72e6a6370a3f9d"
+    },
+    {
+      "leaf_id": 33,
+      "cid": "0,0=2_1,0=1_0,1=6",
+      "cube": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          6
+        ]
+      ],
+      "lits": [
+        2,
+        67,
+        50
+      ],
+      "proof_file": "proofs/leaf_0033.blrat.gz",
+      "raw_blrat_bytes": 96507765,
+      "raw_blrat_sha256": "37a60d5149ab91bdac7ad7df5af8e1a3c8f6a5c1f2a418cdee00ac8c62c15347",
+      "gz_bytes": 37155708,
+      "solve_sec": 13.2,
+      "check_sec": 2.6,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0033.blrat.gz",
+      "gz_sha256": "822f040105c14fef348dc5e7585368820b0d21f4090aa9a5f07cdaf80130c5c7",
+      "cnf_sha256": "ebcb171d54c78e9c729388cdfb43859de40afaf9d64539bc0b00dd9676ad2a7f"
+    },
+    {
+      "leaf_id": 34,
+      "cid": "0,0=2_1,0=1_0,1=7",
+      "cube": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          7
+        ]
+      ],
+      "lits": [
+        2,
+        67,
+        51
+      ],
+      "proof_file": "proofs/leaf_0034.blrat.gz",
+      "raw_blrat_bytes": 143366273,
+      "raw_blrat_sha256": "28b0fbc2738c4376bb3189794ec9548d923f561db5431d941b8645413e764ec0",
+      "gz_bytes": 55161396,
+      "solve_sec": 20.55,
+      "check_sec": 3.97,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0034.blrat.gz",
+      "gz_sha256": "1f65380d9499156bfa6f7896345637add1649324667984874159d3615e060906",
+      "cnf_sha256": "ae66699a384355ea8891d2837bf73e95ccdee78c492baeddcdc0e80fd6e770b1"
+    },
+    {
+      "leaf_id": 35,
+      "cid": "0,0=2_1,0=1_0,1=8",
+      "cube": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          8
+        ]
+      ],
+      "lits": [
+        2,
+        67,
+        52
+      ],
+      "proof_file": "proofs/leaf_0035.blrat.gz",
+      "raw_blrat_bytes": 134974873,
+      "raw_blrat_sha256": "b6a006990f9318a85ba20e18d3603f6d6c39456f90d3d33b0669c45df1d74fb1",
+      "gz_bytes": 51513343,
+      "solve_sec": 18.82,
+      "check_sec": 3.81,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0035.blrat.gz",
+      "gz_sha256": "4020b85fbd82b71bb83de41ef5db7eafd25526d1b4167ca5923f3df2e27f74de",
+      "cnf_sha256": "48e3cbfc14e0b4a6126464c1413ee9fdbdf88c4865816e31a2ac2fa1f63db775"
+    },
+    {
+      "leaf_id": 36,
+      "cid": "0,0=2_1,0=1_0,1=9",
+      "cube": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          9
+        ]
+      ],
+      "lits": [
+        2,
+        67,
+        53
+      ],
+      "proof_file": "proofs/leaf_0036.blrat.gz",
+      "raw_blrat_bytes": 160113164,
+      "raw_blrat_sha256": "6fdc0aabb8c633612839e0806aa4c1b200a2abcc7c3b9c09f2dd0cb3a9078465",
+      "gz_bytes": 61246413,
+      "solve_sec": 22.13,
+      "check_sec": 4.35,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0036.blrat.gz",
+      "gz_sha256": "7c27ea9b0597da5d79b07e6de89271e8e65dd23e29bd71738476324c14f8ed82",
+      "cnf_sha256": "40226086f6b50cb0920fad8bcdf76f571c323cd55b692d2a847c1c191936688c"
+    },
+    {
+      "leaf_id": 37,
+      "cid": "0,0=2_1,0=1_0,1=10",
+      "cube": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          10
+        ]
+      ],
+      "lits": [
+        2,
+        67,
+        54
+      ],
+      "proof_file": "proofs/leaf_0037.blrat.gz",
+      "raw_blrat_bytes": 217354153,
+      "raw_blrat_sha256": "6cc7462a2bbecee942a6c0d5211cb6af0bdb59c7e6084b8a06823d173c3d3650",
+      "gz_bytes": 85565978,
+      "solve_sec": 27.6,
+      "check_sec": 5.65,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0037.blrat.gz",
+      "gz_sha256": "0909f6ba092b7e1b0805c95a147624ecbde222795fffd8272c82f6d158db21ae",
+      "cnf_sha256": "c4841bbf5e1928687193600a3a9d648afe387240a0b898fb5741a4c255e55ef4"
+    },
+    {
+      "leaf_id": 38,
+      "cid": "0,0=2_1,0=1_0,1=11",
+      "cube": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          11
+        ]
+      ],
+      "lits": [
+        2,
+        67,
+        55
+      ],
+      "proof_file": "proofs/leaf_0038.blrat.gz",
+      "raw_blrat_bytes": 16191,
+      "raw_blrat_sha256": "3635a804f88b17f0627f8e28d5cff81b52049a2933570f0f8a8ac0ff5403aa41",
+      "gz_bytes": 9404,
+      "solve_sec": 0.01,
+      "check_sec": 0.02,
+      "cake_out": "s VERIFIED UNSAT",
+      "archive_tar": "b7_k11_exact_leaves.tar",
+      "archive_file": "b7/leaf_0038.blrat.gz",
+      "gz_sha256": "8cc0ac92628927ce09ee56308ade010f0ed2890a187ee8709f706fc55d56e25e",
+      "cnf_sha256": "92e95897b01129ee5f1047262c6e263ab8fa05b1b1474ef19209fa49e3984871"
+    }
+  ]
+}

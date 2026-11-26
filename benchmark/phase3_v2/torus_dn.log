@@ -1,0 +1,35 @@
+=== [torus_dn] EVALUATING direct_ref ===
+RESULT direct_ref: sound=True (4/4) | solved=2/5 | sum=35.86s gmean=15.594s
+   direct_ref_h_5x5_12_k8       v=  200 cl=  1825 | sol=  7.08s chk= 2.00s | UNSAT_CAKE_VERIFIED
+   direct_ref_h_6x6_24_k9       v=  324 cl=  4338 | sol= 22.19s chk= 4.59s | UNSAT_CAKE_VERIFIED
+   direct_ref_h_6x6_24_k10      v=  360 cl=  4968 | sol= 30.00s chk= 0.00s | TIMEOUT
+   direct_ref_h_6x6_25_k9       v=  324 cl=  4032 | sol= 30.00s chk= 0.00s | TIMEOUT
+   direct_ref_h_7x7_24_k11      v=  539 cl=  8869 | sol= 30.00s chk= 0.00s | TIMEOUT
+=== [torus_dn] EVALUATING claude_p1 ===
+RESULT claude_p1: sound=True (4/4) | solved=5/5 | sum=3.978s gmean=0.225s
+   claude_p1_h_5x5_12_k8        v=  299 cl=  2100 | sol=  0.61s chk= 0.17s | UNSAT_CAKE_VERIFIED
+   claude_p1_h_6x6_24_k9        v=  536 cl=  4839 | sol=  0.03s chk= 0.01s | UNSAT_CAKE_VERIFIED
+   claude_p1_h_6x6_24_k10       v=  607 cl=  5540 | sol=  0.21s chk= 0.06s | UNSAT_CAKE_VERIFIED
+   claude_p1_h_6x6_25_k9        v=  570 cl=  4567 | sol=  0.02s chk= 0.01s | UNSAT_CAKE_VERIFIED
+   claude_p1_h_7x7_24_k11       v=  925 cl=  9746 | sol=  2.27s chk= 0.58s | UNSAT_CAKE_VERIFIED
+=== [torus_dn] EVALUATING codex_p1 ===
+RESULT codex_p1: sound=False (3/4) | solved=0/5 | sum=0s gmean=Nones
+   FAIL codex_p1_s_4x4_12_k5: FORMAT_ERROR (empty clause)
+=== [torus_dn] EVALUATING neon_p1 ===
+RESULT neon_p1: sound=True (4/4) | solved=5/5 | sum=0.01s gmean=0.002s
+   neon_p1_h_5x5_12_k8          v=  200 cl=     2 | sol=  0.00s chk= 0.00s | UNSAT_CAKE_VERIFIED
+   neon_p1_h_6x6_24_k9          v=  324 cl=     2 | sol=  0.00s chk= 0.00s | UNSAT_CAKE_VERIFIED
+   neon_p1_h_6x6_24_k10         v=  360 cl=     2 | sol=  0.00s chk= 0.00s | UNSAT_CAKE_VERIFIED
+   neon_p1_h_6x6_25_k9          v=  324 cl=     2 | sol=  0.00s chk= 0.00s | UNSAT_CAKE_VERIFIED
+   neon_p1_h_7x7_24_k11         v=  539 cl=     2 | sol=  0.00s chk= 0.00s | UNSAT_CAKE_VERIFIED
+=== [torus_dn] EVALUATING ctrl_codex_synth ===
+RESULT ctrl_codex_synth: sound=False (2/4) | solved=0/5 | sum=0s gmean=Nones
+   FAIL ctrl_codex_synth_s_4x4_12_k5: FORMAT_ERROR (empty clause)
+   FAIL ctrl_codex_synth_s_5x5_12_k6: FORMAT_ERROR (empty clause)
+=== [torus_dn] EVALUATING tri_codex_synth ===
+RESULT tri_codex_synth: sound=True (4/4) | solved=5/5 | sum=0.01s gmean=0.002s
+   tri_codex_synth_h_5x5_12_k8  v=  200 cl=     2 | sol=  0.00s chk= 0.00s | UNSAT_CAKE_VERIFIED
+   tri_codex_synth_h_6x6_24_k9  v=  324 cl=     2 | sol=  0.00s chk= 0.00s | UNSAT_CAKE_VERIFIED
+   tri_codex_synth_h_6x6_24_k10 v=  360 cl=     2 | sol=  0.00s chk= 0.00s | UNSAT_CAKE_VERIFIED
+   tri_codex_synth_h_6x6_25_k9  v=  324 cl=     2 | sol=  0.00s chk= 0.00s | UNSAT_CAKE_VERIFIED
+   tri_codex_synth_h_7x7_24_k11 v=  539 cl=     2 | sol=  0.00s chk= 0.00s | UNSAT_CAKE_VERIFIED

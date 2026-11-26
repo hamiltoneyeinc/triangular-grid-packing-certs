@@ -1,0 +1,740 @@
+[
+  {
+    "encoder": "direct_ref",
+    "family": "cyl_strip",
+    "soundness_passed": true,
+    "soundness_pass_count": 4,
+    "soundness_total": 4,
+    "heldout_solved": 2,
+    "heldout_total": 5,
+    "heldout_sum_sec": 18.696,
+    "heldout_geomean_sec": 9.348,
+    "soundness": [
+      {
+        "label": "direct_ref_s_6x3_k6",
+        "vars": 108,
+        "clauses": 702,
+        "gen_sec": 0.0,
+        "solve_sec": 0.032,
+        "chk_sec": 0.009,
+        "total_sec": 0.041,
+        "blrat_bytes": 195239,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "direct_ref_s_6x4_k7",
+        "vars": 168,
+        "clauses": 1440,
+        "gen_sec": 0.0,
+        "solve_sec": 0.315,
+        "chk_sec": 0.098,
+        "total_sec": 0.413,
+        "blrat_bytes": 2926742,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "direct_ref_s_6x3_k8",
+        "vars": 144,
+        "clauses": 1008,
+        "gen_sec": 0.0,
+        "solve_sec": 0.004,
+        "chk_sec": 0.0,
+        "total_sec": 0.004,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID cyl_strip C_6xP_3 k=8"
+      },
+      {
+        "label": "direct_ref_s_6x4_k8",
+        "vars": 192,
+        "clauses": 1716,
+        "gen_sec": 0.0,
+        "solve_sec": 0.114,
+        "chk_sec": 0.0,
+        "total_sec": 0.114,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID cyl_strip C_6xP_4 k=8"
+      }
+    ],
+    "heldout": [
+      {
+        "label": "direct_ref_h_8x5_k8",
+        "vars": 320,
+        "clauses": 4180,
+        "gen_sec": 0.001,
+        "solve_sec": 7.333,
+        "chk_sec": 1.93,
+        "total_sec": 9.264,
+        "blrat_bytes": 63992024,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "direct_ref_h_8x6_k8",
+        "vars": 384,
+        "clauses": 5656,
+        "gen_sec": 0.001,
+        "solve_sec": 7.435,
+        "chk_sec": 1.995,
+        "total_sec": 9.432,
+        "blrat_bytes": 63740885,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "direct_ref_h_8x6_k9",
+        "vars": 432,
+        "clauses": 6784,
+        "gen_sec": 0.001,
+        "solve_sec": 30.002,
+        "chk_sec": 0.0,
+        "total_sec": 30.003,
+        "blrat_bytes": 0,
+        "status": "TIMEOUT",
+        "detail": ">30s"
+      },
+      {
+        "label": "direct_ref_h_10x6_k9",
+        "vars": 540,
+        "clauses": 9760,
+        "gen_sec": 0.001,
+        "solve_sec": 30.002,
+        "chk_sec": 0.0,
+        "total_sec": 30.003,
+        "blrat_bytes": 0,
+        "status": "TIMEOUT",
+        "detail": ">30s"
+      },
+      {
+        "label": "direct_ref_h_10x7_k9",
+        "vars": 630,
+        "clauses": 12505,
+        "gen_sec": 0.002,
+        "solve_sec": 30.002,
+        "chk_sec": 0.0,
+        "total_sec": 30.004,
+        "blrat_bytes": 0,
+        "status": "TIMEOUT",
+        "detail": ">30s"
+      }
+    ]
+  },
+  {
+    "encoder": "claude_p1",
+    "family": "cyl_strip",
+    "soundness_passed": true,
+    "soundness_pass_count": 4,
+    "soundness_total": 4,
+    "heldout_solved": 5,
+    "heldout_total": 5,
+    "heldout_sum_sec": 19.646,
+    "heldout_geomean_sec": 2.245,
+    "soundness": [
+      {
+        "label": "claude_p1_s_6x3_k6",
+        "vars": 269,
+        "clauses": 1200,
+        "gen_sec": 0.0,
+        "solve_sec": 0.008,
+        "chk_sec": 0.003,
+        "total_sec": 0.011,
+        "blrat_bytes": 30770,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "claude_p1_s_6x4_k7",
+        "vars": 456,
+        "clauses": 2069,
+        "gen_sec": 0.001,
+        "solve_sec": 0.064,
+        "chk_sec": 0.011,
+        "total_sec": 0.076,
+        "blrat_bytes": 273947,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "claude_p1_s_6x3_k8",
+        "vars": 379,
+        "clauses": 1574,
+        "gen_sec": 0.0,
+        "solve_sec": 0.003,
+        "chk_sec": 0.0,
+        "total_sec": 0.004,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID cyl_strip C_6xP_3 k=8"
+      },
+      {
+        "label": "claude_p1_s_6x4_k8",
+        "vars": 529,
+        "clauses": 2316,
+        "gen_sec": 0.001,
+        "solve_sec": 0.007,
+        "chk_sec": 0.0,
+        "total_sec": 0.008,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID cyl_strip C_6xP_4 k=8"
+      }
+    ],
+    "heldout": [
+      {
+        "label": "claude_p1_h_8x5_k8",
+        "vars": 967,
+        "clauses": 4528,
+        "gen_sec": 0.001,
+        "solve_sec": 0.417,
+        "chk_sec": 0.101,
+        "total_sec": 0.519,
+        "blrat_bytes": 3053396,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "claude_p1_h_8x6_k8",
+        "vars": 1208,
+        "clauses": 5916,
+        "gen_sec": 0.002,
+        "solve_sec": 0.465,
+        "chk_sec": 0.112,
+        "total_sec": 0.579,
+        "blrat_bytes": 3331832,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "claude_p1_h_8x6_k9",
+        "vars": 1355,
+        "clauses": 6418,
+        "gen_sec": 0.002,
+        "solve_sec": 2.621,
+        "chk_sec": 0.638,
+        "total_sec": 3.261,
+        "blrat_bytes": 18970761,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "claude_p1_h_10x6_k9",
+        "vars": 2000,
+        "clauses": 9622,
+        "gen_sec": 0.003,
+        "solve_sec": 5.878,
+        "chk_sec": 1.255,
+        "total_sec": 7.136,
+        "blrat_bytes": 39566175,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "claude_p1_h_10x7_k9",
+        "vars": 2347,
+        "clauses": 11630,
+        "gen_sec": 0.005,
+        "solve_sec": 6.735,
+        "chk_sec": 1.411,
+        "total_sec": 8.151,
+        "blrat_bytes": 46660710,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      }
+    ]
+  },
+  {
+    "encoder": "codex_p1",
+    "family": "cyl_strip",
+    "soundness_passed": true,
+    "soundness_pass_count": 4,
+    "soundness_total": 4,
+    "heldout_solved": 3,
+    "heldout_total": 5,
+    "heldout_sum_sec": 34.382,
+    "heldout_geomean_sec": 4.663,
+    "soundness": [
+      {
+        "label": "codex_p1_s_6x3_k6",
+        "vars": 284,
+        "clauses": 825,
+        "gen_sec": 0.0,
+        "solve_sec": 0.016,
+        "chk_sec": 0.005,
+        "total_sec": 0.021,
+        "blrat_bytes": 103858,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "codex_p1_s_6x4_k7",
+        "vars": 391,
+        "clauses": 1179,
+        "gen_sec": 0.0,
+        "solve_sec": 0.114,
+        "chk_sec": 0.027,
+        "total_sec": 0.142,
+        "blrat_bytes": 717559,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "codex_p1_s_6x3_k8",
+        "vars": 354,
+        "clauses": 925,
+        "gen_sec": 0.0,
+        "solve_sec": 0.032,
+        "chk_sec": 0.0,
+        "total_sec": 0.032,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID cyl_strip C_6xP_3 k=8"
+      },
+      {
+        "label": "codex_p1_s_6x4_k8",
+        "vars": 438,
+        "clauses": 1247,
+        "gen_sec": 0.0,
+        "solve_sec": 0.016,
+        "chk_sec": 0.0,
+        "total_sec": 0.016,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID cyl_strip C_6xP_4 k=8"
+      }
+    ],
+    "heldout": [
+      {
+        "label": "codex_p1_h_8x5_k8",
+        "vars": 723,
+        "clauses": 2955,
+        "gen_sec": 0.001,
+        "solve_sec": 1.217,
+        "chk_sec": 0.362,
+        "total_sec": 1.58,
+        "blrat_bytes": 11278259,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "codex_p1_h_8x6_k8",
+        "vars": 827,
+        "clauses": 3843,
+        "gen_sec": 0.001,
+        "solve_sec": 1.618,
+        "chk_sec": 0.471,
+        "total_sec": 2.09,
+        "blrat_bytes": 13347858,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "codex_p1_h_8x6_k9",
+        "vars": 922,
+        "clauses": 3983,
+        "gen_sec": 0.001,
+        "solve_sec": 25.191,
+        "chk_sec": 5.52,
+        "total_sec": 30.712,
+        "blrat_bytes": 191959555,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "codex_p1_h_10x6_k9",
+        "vars": 1099,
+        "clauses": 6425,
+        "gen_sec": 0.001,
+        "solve_sec": 30.001,
+        "chk_sec": 0.0,
+        "total_sec": 30.002,
+        "blrat_bytes": 0,
+        "status": "TIMEOUT",
+        "detail": ">30s"
+      },
+      {
+        "label": "codex_p1_h_10x7_k9",
+        "vars": 1238,
+        "clauses": 8145,
+        "gen_sec": 0.002,
+        "solve_sec": 30.002,
+        "chk_sec": 0.0,
+        "total_sec": 30.003,
+        "blrat_bytes": 0,
+        "status": "TIMEOUT",
+        "detail": ">30s"
+      }
+    ]
+  },
+  {
+    "encoder": "neon_p1",
+    "family": "cyl_strip",
+    "soundness_passed": true,
+    "soundness_pass_count": 4,
+    "soundness_total": 4,
+    "heldout_solved": 5,
+    "heldout_total": 5,
+    "heldout_sum_sec": 31.276,
+    "heldout_geomean_sec": 2.945,
+    "soundness": [
+      {
+        "label": "neon_p1_s_6x3_k6",
+        "vars": 243,
+        "clauses": 857,
+        "gen_sec": 0.0,
+        "solve_sec": 0.008,
+        "chk_sec": 0.003,
+        "total_sec": 0.011,
+        "blrat_bytes": 24736,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "neon_p1_s_6x4_k7",
+        "vars": 353,
+        "clauses": 1334,
+        "gen_sec": 0.0,
+        "solve_sec": 0.032,
+        "chk_sec": 0.008,
+        "total_sec": 0.04,
+        "blrat_bytes": 176166,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "neon_p1_s_6x3_k8",
+        "vars": 308,
+        "clauses": 1096,
+        "gen_sec": 0.0,
+        "solve_sec": 0.003,
+        "chk_sec": 0.0,
+        "total_sec": 0.004,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID cyl_strip C_6xP_3 k=8"
+      },
+      {
+        "label": "neon_p1_s_6x4_k8",
+        "vars": 398,
+        "clauses": 1505,
+        "gen_sec": 0.0,
+        "solve_sec": 0.032,
+        "chk_sec": 0.0,
+        "total_sec": 0.032,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID cyl_strip C_6xP_4 k=8"
+      }
+    ],
+    "heldout": [
+      {
+        "label": "neon_p1_h_8x5_k8",
+        "vars": 632,
+        "clauses": 2606,
+        "gen_sec": 0.001,
+        "solve_sec": 0.515,
+        "chk_sec": 0.141,
+        "total_sec": 0.657,
+        "blrat_bytes": 4146486,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "neon_p1_h_8x6_k8",
+        "vars": 725,
+        "clauses": 3478,
+        "gen_sec": 0.001,
+        "solve_sec": 0.365,
+        "chk_sec": 0.111,
+        "total_sec": 0.477,
+        "blrat_bytes": 3582965,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "neon_p1_h_8x6_k9",
+        "vars": 842,
+        "clauses": 3797,
+        "gen_sec": 0.001,
+        "solve_sec": 3.627,
+        "chk_sec": 1.031,
+        "total_sec": 4.659,
+        "blrat_bytes": 32918175,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "neon_p1_h_10x6_k9",
+        "vars": 1017,
+        "clauses": 5505,
+        "gen_sec": 0.002,
+        "solve_sec": 7.636,
+        "chk_sec": 1.827,
+        "total_sec": 9.465,
+        "blrat_bytes": 60772781,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "neon_p1_h_10x7_k9",
+        "vars": 1136,
+        "clauses": 6814,
+        "gen_sec": 0.002,
+        "solve_sec": 13.058,
+        "chk_sec": 2.958,
+        "total_sec": 16.018,
+        "blrat_bytes": 102907931,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      }
+    ]
+  },
+  {
+    "encoder": "ctrl_claude_synth",
+    "family": "cyl_strip",
+    "soundness_passed": true,
+    "soundness_pass_count": 4,
+    "soundness_total": 4,
+    "heldout_solved": 5,
+    "heldout_total": 5,
+    "heldout_sum_sec": 18.34,
+    "heldout_geomean_sec": 2.157,
+    "soundness": [
+      {
+        "label": "ctrl_claude_synth_s_6x3_k6",
+        "vars": 274,
+        "clauses": 1260,
+        "gen_sec": 0.0,
+        "solve_sec": 0.008,
+        "chk_sec": 0.003,
+        "total_sec": 0.012,
+        "blrat_bytes": 41666,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "ctrl_claude_synth_s_6x4_k7",
+        "vars": 456,
+        "clauses": 2069,
+        "gen_sec": 0.001,
+        "solve_sec": 0.064,
+        "chk_sec": 0.011,
+        "total_sec": 0.076,
+        "blrat_bytes": 273947,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "ctrl_claude_synth_s_6x3_k8",
+        "vars": 384,
+        "clauses": 1656,
+        "gen_sec": 0.0,
+        "solve_sec": 0.003,
+        "chk_sec": 0.0,
+        "total_sec": 0.004,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID cyl_strip C_6xP_3 k=8"
+      },
+      {
+        "label": "ctrl_claude_synth_s_6x4_k8",
+        "vars": 529,
+        "clauses": 2316,
+        "gen_sec": 0.001,
+        "solve_sec": 0.007,
+        "chk_sec": 0.0,
+        "total_sec": 0.008,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID cyl_strip C_6xP_4 k=8"
+      }
+    ],
+    "heldout": [
+      {
+        "label": "ctrl_claude_synth_h_8x5_k8",
+        "vars": 974,
+        "clauses": 4640,
+        "gen_sec": 0.001,
+        "solve_sec": 0.415,
+        "chk_sec": 0.098,
+        "total_sec": 0.514,
+        "blrat_bytes": 2967113,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "ctrl_claude_synth_h_8x6_k8",
+        "vars": 1208,
+        "clauses": 5916,
+        "gen_sec": 0.002,
+        "solve_sec": 0.465,
+        "chk_sec": 0.106,
+        "total_sec": 0.573,
+        "blrat_bytes": 3331832,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "ctrl_claude_synth_h_8x6_k9",
+        "vars": 1355,
+        "clauses": 6418,
+        "gen_sec": 0.002,
+        "solve_sec": 2.621,
+        "chk_sec": 0.599,
+        "total_sec": 3.223,
+        "blrat_bytes": 18970761,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "ctrl_claude_synth_h_10x6_k9",
+        "vars": 2000,
+        "clauses": 9622,
+        "gen_sec": 0.003,
+        "solve_sec": 5.926,
+        "chk_sec": 1.192,
+        "total_sec": 7.121,
+        "blrat_bytes": 39566175,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "ctrl_claude_synth_h_10x7_k9",
+        "vars": 2356,
+        "clauses": 11791,
+        "gen_sec": 0.005,
+        "solve_sec": 5.732,
+        "chk_sec": 1.172,
+        "total_sec": 6.909,
+        "blrat_bytes": 40163305,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      }
+    ]
+  },
+  {
+    "encoder": "tri_claude_synth",
+    "family": "cyl_strip",
+    "soundness_passed": true,
+    "soundness_pass_count": 4,
+    "soundness_total": 4,
+    "heldout_solved": 5,
+    "heldout_total": 5,
+    "heldout_sum_sec": 21.195,
+    "heldout_geomean_sec": 2.224,
+    "soundness": [
+      {
+        "label": "tri_claude_synth_s_6x3_k6",
+        "vars": 286,
+        "clauses": 1265,
+        "gen_sec": 0.0,
+        "solve_sec": 0.008,
+        "chk_sec": 0.003,
+        "total_sec": 0.011,
+        "blrat_bytes": 42207,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "tri_claude_synth_s_6x4_k7",
+        "vars": 479,
+        "clauses": 2158,
+        "gen_sec": 0.001,
+        "solve_sec": 0.032,
+        "chk_sec": 0.008,
+        "total_sec": 0.04,
+        "blrat_bytes": 175255,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "tri_claude_synth_s_6x3_k8",
+        "vars": 430,
+        "clauses": 1768,
+        "gen_sec": 0.0,
+        "solve_sec": 0.008,
+        "chk_sec": 0.0,
+        "total_sec": 0.008,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID cyl_strip C_6xP_3 k=8"
+      },
+      {
+        "label": "tri_claude_synth_s_6x4_k8",
+        "vars": 575,
+        "clauses": 2493,
+        "gen_sec": 0.001,
+        "solve_sec": 0.007,
+        "chk_sec": 0.0,
+        "total_sec": 0.008,
+        "blrat_bytes": 0,
+        "status": "SAT_VERIFIED",
+        "detail": "VALID cyl_strip C_6xP_4 k=8"
+      }
+    ],
+    "heldout": [
+      {
+        "label": "tri_claude_synth_h_8x5_k8",
+        "vars": 967,
+        "clauses": 4530,
+        "gen_sec": 0.001,
+        "solve_sec": 0.365,
+        "chk_sec": 0.086,
+        "total_sec": 0.452,
+        "blrat_bytes": 2670783,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "tri_claude_synth_h_8x6_k8",
+        "vars": 1208,
+        "clauses": 5918,
+        "gen_sec": 0.002,
+        "solve_sec": 0.415,
+        "chk_sec": 0.097,
+        "total_sec": 0.513,
+        "blrat_bytes": 3035731,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "tri_claude_synth_h_8x6_k9",
+        "vars": 1355,
+        "clauses": 6420,
+        "gen_sec": 0.002,
+        "solve_sec": 2.62,
+        "chk_sec": 0.658,
+        "total_sec": 3.28,
+        "blrat_bytes": 19163314,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "tri_claude_synth_h_10x6_k9",
+        "vars": 2000,
+        "clauses": 9624,
+        "gen_sec": 0.003,
+        "solve_sec": 6.532,
+        "chk_sec": 1.382,
+        "total_sec": 7.917,
+        "blrat_bytes": 46070202,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      },
+      {
+        "label": "tri_claude_synth_h_10x7_k9",
+        "vars": 2347,
+        "clauses": 11632,
+        "gen_sec": 0.004,
+        "solve_sec": 7.587,
+        "chk_sec": 1.443,
+        "total_sec": 9.033,
+        "blrat_bytes": 46332149,
+        "status": "UNSAT_CAKE_VERIFIED",
+        "detail": "s VERIFIED UNSAT"
+      }
+    ]
+  }
+]
