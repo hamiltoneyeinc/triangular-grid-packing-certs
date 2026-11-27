@@ -21,7 +21,7 @@ All Phase 3B and symmetric Milestone 1 runs below used `CaDiCaL 3.1.0 --modelall
 
 | Family (Synthesizer, Per-Instance Cap) | Direct Baseline | Same-Family Control | 3-Family Triharness | Notes |
 |---|---:|---|---|---|
-| **M1: `tri2q + rect`** (Codex, 90s) | 2/6 *(60s cal)* | `ctrl_codex`: 8/8 cal, **5/6** (21.74s) | `tri_codex`: 8/8 cal, **6/6** (109.14s) | Only arm solving `B_6, k=10` (80.36s) across all 6 symmetric arms |
+| **M1: `tri2q + rect`** (Codex, 90s) | 2/6 *(60s cal)* | `ctrl_codex`: 8/8 cal, **5/6** (21.74s) | `tri_codex`: 8/8 cal, **6/6** (109.14s) | Only arm solving `B_6, k=10` (80.36s solve / 86.13s total) across all 6 symmetric arms |
 | **M1: `tri2q + rect`** (Claude, 90s) | 2/6 *(60s cal)* | `ctrl_claude`: 8/8 cal, **5/6** (30.24s) | `tri_claude`: 8/8 cal, **5/6** (135.92s) | `tri_claude` solved 6/6 on CaDiCaL 1.7.4 (178.7s) but hit 90s cap on 3.1.0 |
 | **M1: `tri2q + rect`** (Gemini, 90s) | 2/6 *(60s cal)* | `ctrl_gemini`: 8/8 cal, **5/6** (27.23s) | `tri_gemini`: 8/8 cal, **5/6** (29.88s) | Tie (5/6 vs 5/6) |
 | **P3: `torus_dn`** (Codex, 30s) | 2/5 | `ctrl_codex`: **FORMAT_ERROR** raw (**0/5**); **5/5** if empty clause allowed | `tri_codex`: 4/4 cal, **5/5** (0.01s*) | Format-gate artifact (*both use capacity shortcut; `claude_p1` solved 5/5 in 3.98s without shortcut) |

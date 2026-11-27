@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Phase 2A: Formally verified Cube-and-Conquer certification of chi_{S_2}(T) >= 13
+r"""Formally verified Cube-and-Conquer certification of chi_{S_2}(T) >= 13
 via B_9^T(0), k=12, origin_color=7 using CaDiCaL 3.1.0 (binary LRAT) + HOL4/CakeML cake_lpr.
 
 Architecture (zero-gap machine-checked C&C):
@@ -186,7 +186,7 @@ def main() -> int:
     ap.add_argument("--workers", type=int, default=3)
     ap.add_argument("--cube-timeout", type=int, default=240)
     ap.add_argument("--wall-budget", type=int, default=3600)
-    ap.add_argument("--out-dir", default="/scratch/b9_k12_pin7")
+    ap.add_argument("--out-dir", default="./b9_k12_pin7_out")
     ap.add_argument("--keep-proofs", choices=("gz", "raw", "none"), default="gz")
     ap.add_argument("--verify-cover", action="store_true", help="Also run cake_lpr on cover tautology")
     args = ap.parse_args()

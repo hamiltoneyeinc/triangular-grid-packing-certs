@@ -1,16 +1,19 @@
 #!/usr/bin/env python3
-"""Phase 2C: Certify exact finite-ball values chi_{S_2}(B_r^T(0)) for r = 1..6 (and SAT probe r=7).
+"""Certify exact finite-ball values chi_{S_2}(B_r^T(0)) for r = 0..6 (and SAT probe for r = 7).
 
-For every r in {1, 2, 3, 4, 5}:
-  - Pure-definition direct CNF (ZERO symmetry/dominance clauses) for UNSAT at k-1,
-    solved with CaDiCaL 3.1.0 (binary LRAT) and formally verified by HOL4/CakeML `cake_lpr`!
-  - Exact SAT witness at k, verified by an independent brute-force graph-distance checker!
-For r = 6:
-  - Verified exact value chi_{S_2}(B_6^T(0)) = 11:
-    * k=11 SAT witness verified independently,
-    * k=10 UNSAT formally verified by `cake_lpr` (using triharness_synth_codex + soundness proof;
-      we also record the direct+D6 check if fast).
+For every r in {1, 2, 3, 4}:
+  - Pure-definition direct CNF (zero symmetry/dominance clauses) for UNSAT at k-1,
+    solved with CaDiCaL 3.1.0 (binary LRAT) and formally verified by HOL4/CakeML `cake_lpr`.
+  - Exact SAT witness at k, verified by an independent brute-force graph-distance checker.
+For r in {5, 6}:
+  - Exact SAT witness at k (k=10 for r=5, k=11 for r=6) verified independently.
+  - UNSAT at k-1 formally verified by `cake_lpr` using unpinned `triharness_synth_codex`
+    (equisatisfiable by Corollary 1 in paper/main.tex).
+For r = 7:
+  - SAT witness at k=12 verified here; exact UNSAT at k=11 is certified via the 37-leaf
+    cube-and-conquer proof archived in proofs/finite_balls_s2/B7_k11_exact/.
 """
+import argparse
 import hashlib
 import json
 import pathlib
@@ -131,7 +134,10 @@ def certify_unsat(radius: int, k: int, mode: str, out_dir: pathlib.Path, timeout
 
 
 def main() -> int:
-    out_dir = pathlib.Path("/scratch/finite_balls_s2")
+    ap = argparse.ArgumentParser(description="Certify exact finite-ball chi_{S_2}(B_r^T(0)) values.")
+    ap.add_argument("--out-dir", default="./finite_balls_s2_out", help="Output directory for generated witnesses and proofs")
+    args = ap.parse_args()
+    out_dir = pathlib.Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     results = []
 

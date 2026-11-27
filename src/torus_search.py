@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Phase 1: Periodic triangular-torus SAT witness searcher & independent infinite-lift verifier.
+"""Periodic triangular-torus SAT witness searcher & independent infinite-lift verifier.
 
 Exact math on the infinite triangular grid T = Z^2 with metric:
     d((x1,y1), (x2,y2)) = (|dx| + |dy| + |dx+dy|) // 2 = max(|dx|, |dy|, |dx+dy|).

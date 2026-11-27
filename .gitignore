@@ -13,5 +13,8 @@ proofs/finite_balls_s2/B6_k10_triharness.blrat
 paper/*.aux
 paper/*.bbl
 paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
 paper/*.log
 paper/*.out
+paper/*.synctex.gz

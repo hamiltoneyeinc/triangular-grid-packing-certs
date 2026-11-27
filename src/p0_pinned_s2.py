@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Origin-pinned S_2 encoders (direct+D6 vs triharness_synth_codex+pin) for Phase 0 Item 4.
+"""Origin-pinned S_2 encoders (direct+D6 and triharness_synth_codex+pin).
 
 Soundness of origin pinning for infinite triangular grid T:
   Suppose T has a valid 2-quasi-packing k-coloring. Pick any target color p in 3..k.

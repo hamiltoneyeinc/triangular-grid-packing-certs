@@ -1,6 +1,6 @@
 # Independent Public Audit: Soundness, Proof Verification, and Primary-Source Citation Check
 
-This audit documents every trusted component between the mathematical theorems in `paper/main.tex` and the verified proof files. Every check below can be replayed via `verify_all.py`.
+This audit documents every trusted component between the mathematical theorems in [`paper/main.pdf`](paper/main.pdf) ([`paper/main.tex`](paper/main.tex)) and the verified proof files. Every check below can be replayed via `verify_all.py`.
 
 ---
 
@@ -19,7 +19,7 @@ The proof of $\chi^{2,3}_\rho(\mathcal{T}) \ge 15$ uses **no symmetry breaking**
 
 ---
 
-## 2. Theorems 2 & 3 Audit: $\chi^{2,3}_\rho(\mathcal{T}) \le 21$ and $\chi_{S_2}(\mathcal{T}) \le 18$
+## 2. Theorems 2 & 3 Audit: $`\chi^{2,3}_\rho(\mathcal{T}) \le 21`$ and $`\chi_{S_2}(\mathcal{T}) \le 18`$
 
 - **Theorem 2 witness ($\chi^{2,3}_\rho(\mathcal{T}) \le 21$):** `proofs/witnesses/tri_23_packing_k21_H14_0_28.json` (392 vertices on $\Lambda = 14\mathbb{Z} \times 28\mathbb{Z}$, shortest nonzero lattice vector $\lambda_1 = 14 > s_{21} = 8$, SHA-256 `1bcea4b61bd30f12...`). Two independent verifiers (algebraic HNF distance in `torus_search.py` and direct 6-neighbor graph BFS in `verify_all.py`) check all 392 fundamental-domain vertices across all 22,236 forbidden-radius directed offsets, confirming 0 conflicts and exact color counts `(56,56,56, 26,24,26, 16,14,16, 14,14,14, 8,8,8, 6,6,6, 6,6,6)` (sum $= 392$).
 - **Theorem 3 witness ($\chi_{S_2}(\mathcal{T}) \le 18$):** `proofs/witnesses/tri_s2_packing_k18_H24_0_48.json` (1,152 vertices on $\Lambda = 24\mathbb{Z} \times 48\mathbb{Z}$, shortest nonzero lattice vector $\lambda_1 = 24 > s_{18} = 17$, colors 1 and 2 on cosets $(x - y) \equiv 1, 2 \pmod 3$, SHA-256 `d1a3e7585229e087...`). Two independent verifiers (algebraic HNF and 6-neighbor graph BFS) check all 1,152 fundamental-domain vertices across all 53,652 forbidden-radius directed offsets, confirming 0 conflicts and exact color counts `(384,384, 95,96, 48,30, 24,24, 10,10, 8,8, 6,5, 6,6, 4,4)` (sum $= 1{,}152$).
@@ -36,7 +36,7 @@ The proof of $\chi^{2,3}_\rho(\mathcal{T}) \ge 15$ uses **no symmetry breaking**
    - Pinned case minimizes $\Phi_p(c) = \sum_{v \ne (0,0)} \max(c(v), 2)$ (origin exempted from ALOD); unpinned case ($B_5, B_6, B_7$) minimizes $\Phi_{\text{all}}(c) = \sum_{v \in B_r} \max(c(v), 2)$ over all vertices.
    - Because $k \ge 6$, all four top ordinary color blocks ($k, k-1, k-2, k-3$) and all central cliques ($k, \dots, 3$) involve strictly colors $\ge 3$, preserving $1 \leftrightarrow 2$ invariance prior to the final `occ_2 >=_lex occ_1` tie-break.
    - Dropping repeated literal pairs $(a, b)$ or $(b, a)$ inside `_lex_prefix` preserves the tied-prefix constraint because $a = b$ already holds on any tied prefix.
-   - When all central blocks are empty (unpinned $B_5, B_6, B_7$), the earliest-ordinary-block color-$k$ guard (the `if not singletons:` block of `_break_symmetry` in `src/triharness_synth_codex.py`) holds by $D_6$-maximality of $V(c)$.
+   - When all central blocks are empty (unpinned $`B_5, B_6, B_7`$), the earliest-ordinary-block color-$`k`$ guard (the `if not singletons:` block of `_break_symmetry` in `src/triharness_synth_codex.py`) holds by $`D_6`$-maximality of $`V(c)`$.
 
 ### Cube-and-Conquer Packaging & Third-Party Replay
 1. Base CNF `proofs/b9_k12_pin7/base_B9_k12_pin7.cnf` (9,692 vars, 55,647 clauses, SHA-256 `db3c98e55ec3e05e...`) is regenerated clause-for-clause by `verify_all.py`.
@@ -60,7 +60,7 @@ The proof of $\chi^{2,3}_\rho(\mathcal{T}) \ge 15$ uses **no symmetry breaking**
 - **Korže, Markuš & Vesel (`DOI 10.1016/j.dam.2018.09.018`, *Discrete Appl. Math.* 257, 2019, pp. 353–358):**
   - OpenAlex (3 citations), Semantic Scholar (3 citations), Crossref (2 citations): Brešar et al. (2020) survey (`10.7151/dmgt.2320`), Gözüpek & Peterin (2025) Grundy variant (`10.1016/j.dam.2025.03.024`), Moqa et al. (2025) cylinder packing (`10.1016/j.dam.2025.05.039`).
   - Gastineau–Kheddouci–Togni (2015, `10.26493/1855-3974.436.178`, `arXiv:1505.07781`): 13 post-2018 citations in OpenAlex — zero improvements to $(2,3)$-packing of $\mathcal{T}$.
-  - Verdict: Both $\chi^{2,3}_\rho(\mathcal{T}) \ge 15$ and $\chi^{2,3}_\rho(\mathcal{T}) \le 21$ improve $14 \le \chi^{2,3}_\rho(\mathcal{T}) \le 24$ across all checked databases (courtesy verification sent to Vesel & Korže).
+  - Verdict: Both $`\chi^{2,3}_\rho(\mathcal{T}) \ge 15`$ and $`\chi^{2,3}_\rho(\mathcal{T}) \le 21`$ improve $`14 \le \chi^{2,3}_\rho(\mathcal{T}) \le 24`$ across all checked databases (verified against OpenAlex, Semantic Scholar, and Crossref as of 2026-11-26).
 - **Grochowski & Junosza-Szaniawski (`DOI 10.1016/j.disc.2024.114308`, *Discrete Math.* 348(2), 2025):** Proved $11 \le \chi_{S_2}(\mathcal{T}) \le 33$.
 - **Han, Zheng & Zhang (`DOI 10.2139/ssrn.5934309`, 2025):** Their SSRN abstract reports uncertified SAT bounds **$14 \le \chi_{S_2}(\mathcal{T}) \le 25$**. Accordingly, Theorem 3 ($\chi_{S_2}(\mathcal{T}) \le 18$) improves the upper bound by 7 colors over Han–Zheng–Zhang (and 15 over Grochowski–Junosza-Szaniawski), while Theorem 4 ($\chi_{S_2}(\mathcal{T}) \ge 13$) is presented accurately as an independent `cake_lpr` certificate-backed lower bound of 13.
 
