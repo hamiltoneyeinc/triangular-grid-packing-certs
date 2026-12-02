@@ -1,13 +1,13 @@
 # Improved Machine-Checked Bounds for $(2,3)$-Packing and $2$-Quasi-Packing Colorings of the Infinite Triangular Grid
 
 [![Preprint PDF](https://img.shields.io/badge/Preprint-paper%2Fmain.pdf-b31b1b.svg)](paper/main.pdf)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24570796.svg)](https://doi.org/10.5281/zenodo.24570796)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24570795.svg)](https://doi.org/10.5281/zenodo.24570795)
 [![Code License: MIT](https://img.shields.io/badge/Code_License-MIT-blue.svg)](LICENSE)
 [![Paper & Proofs: CC BY 4.0](https://img.shields.io/badge/Paper_%26_Proofs-CC_BY_4.0-lightgrey.svg)](LICENSE-CC-BY-4.0.txt)
 
 **Author:** Christopher Hamilton (`christopherhamiltonresearch@gmail.com`)  
 **Preprint:** [`paper/main.pdf`](paper/main.pdf) (8 pages; LaTeX source in [`paper/main.tex`](paper/main.tex))  
-**Proof Archive (8.41 GB / 7.83 GiB, 212 `cake_lpr` proofs):** [doi:10.5281/zenodo.24570796](https://doi.org/10.5281/zenodo.24570796)  
+**Proof Archive (8.41 GB / 7.83 GiB, 212 `cake_lpr` proofs):** [doi:10.5281/zenodo.24570795](https://doi.org/10.5281/zenodo.24570795)  
 **Trusted-Base & Literature Audit:** [`AUDIT.md`](AUDIT.md)
 
 This repository contains the preprint, standalone CNF generators, formally verified proof certificates (`cake_lpr`), explicit periodic coloring witnesses, exact finite-ball sequence proofs, C++17 torus local-search solvers, independent C++17 LRAT checker, and third-party verification suite for packing colorings of the infinite triangular grid $`\mathcal{T}`$.
@@ -27,8 +27,8 @@ This repository contains the preprint, standalone CNF generators, formally verif
 | $`(2,3)`$-packing lower bound $`\chi^{2,3}_\rho(\mathcal{T})`$ | $`\ge 14`$ (Korže, Markuš & Vesel, 2019) | **$`\chi^{2,3}_\rho(\mathcal{T}) \ge 15`$** | [`proofs/shot23_R5_v31.blrat`](proofs/shot23_R5_v31.blrat) (24 KB, in repo) | `cake_lpr` (`s VERIFIED UNSAT`) + exact $`B_{5403}`$ proof |
 | $`(2,3)`$-packing upper bound $`\chi^{2,3}_\rho(\mathcal{T})`$ | $`\le 24`$ (Korže, Markuš & Vesel, 2019) | **$`\chi^{2,3}_\rho(\mathcal{T}) \le 21`$** | [`proofs/witnesses/tri_23_packing_k21_H14_0_28.json`](proofs/witnesses/tri_23_packing_k21_H14_0_28.json) (in repo) | Two independent verifiers: algebraic HNF + 6-neighbor BFS ($`14 \times 28`$, $`N=392`$, 22,236 offsets) |
 | $`2`$-quasi-packing upper bound $`\chi_{S_2}(\mathcal{T})`$ | $`\le 33`$ (Grochowski & Junosza-Szaniawski, 2025); $`\le 25`$ uncertified (Han, Zheng & Zhang, 2025) | **$`\chi_{S_2}(\mathcal{T}) \le 18`$** *(-7 colors)* | [`proofs/witnesses/tri_s2_packing_k18_H24_0_48.json`](proofs/witnesses/tri_s2_packing_k18_H24_0_48.json) (in repo) | Two independent verifiers: algebraic HNF + 6-neighbor BFS ($`24 \times 48`$, $`N=1{,}152`$, 53,652 offsets) |
-| $`2`$-quasi-packing lower bound $`\chi_{S_2}(\mathcal{T})`$ | $`\ge 11`$ (Grochowski & Junosza-Szaniawski, 2025); uncertified $`\ge 14`$ (Han, Zheng & Zhang, 2025) | **$`\chi_{S_2}(\mathcal{T}) \ge 13`$** *(independent `cake_lpr` certificate)* | `b9_k12_leaves_b{1,2}.tar` (5.201 GB / 4.84 GiB on [Zenodo](https://doi.org/10.5281/zenodo.24570796)) + [`proofs/b9_k12_pin7/cover_tautology.blrat`](proofs/b9_k12_pin7/cover_tautology.blrat) (71 KB, in repo) | `cake_lpr` (164/164 leaves + cover tautology `s VERIFIED UNSAT`) |
-| Exact finite-ball sequence $`\chi_{S_2}(B_r^{\mathcal{T}}(0))`$ | — | **`1, 3, 6, 8, 9, 10, 11, 12`** ($`r = 0..7`$) | [`proofs/finite_balls_s2/`](proofs/finite_balls_s2/) (all 8 witnesses + CNFs + `B7` 37-leaf cover + `b7_k11_exact_leaves.tar` on [Zenodo](https://doi.org/10.5281/zenodo.24570796)) | Two independent coloring checkers (algebraic + induced BFS) + `cake_lpr` |
+| $`2`$-quasi-packing lower bound $`\chi_{S_2}(\mathcal{T})`$ | $`\ge 11`$ (Grochowski & Junosza-Szaniawski, 2025); uncertified $`\ge 14`$ (Han, Zheng & Zhang, 2025) | **$`\chi_{S_2}(\mathcal{T}) \ge 13`$** *(independent `cake_lpr` certificate)* | `b9_k12_leaves_b{1,2}.tar` (5.201 GB / 4.84 GiB on [Zenodo](https://doi.org/10.5281/zenodo.24570795)) + [`proofs/b9_k12_pin7/cover_tautology.blrat`](proofs/b9_k12_pin7/cover_tautology.blrat) (71 KB, in repo) | `cake_lpr` (164/164 leaves + cover tautology `s VERIFIED UNSAT`) |
+| Exact finite-ball sequence $`\chi_{S_2}(B_r^{\mathcal{T}}(0))`$ | — | **`1, 3, 6, 8, 9, 10, 11, 12`** ($`r = 0..7`$) | [`proofs/finite_balls_s2/`](proofs/finite_balls_s2/) (all 8 witnesses + CNFs + `B7` 37-leaf cover + `b7_k11_exact_leaves.tar` on [Zenodo](https://doi.org/10.5281/zenodo.24570795)) | Two independent coloring checkers (algebraic + induced BFS) + `cake_lpr` |
 
 Combined, these results tighten $`(2,3)`$-packing coloring of $`\mathcal{T}`$ on both sides from $`[14, 24]`$ (width 10) to **$`[15, 21]`$** (width 6). For $`2`$-quasi-packing coloring of $`\mathcal{T}`$, the new artifacts establish **$`[13, 18]`$** (lower bound chained to `cake_lpr`, upper bound checked directly from the explicit periodic coloring), and combining the new upper bound with Han, Zheng, and Zhang's reported lower bound narrows the open interval to **$`[14, 18]`$** (width 4; vs. published $`[11, 33]`$).
 
@@ -51,7 +51,7 @@ With `--cake-lpr`, quick mode replays all 6 in-repo `cake_lpr` proofs (`shot23_R
 
 ### 2. Full Strict Replay of Monolithic Zenodo Proofs (11 `cake_lpr` Proofs)
 
-Download the large binary LRAT archives from [Zenodo (doi:10.5281/zenodo.24570796)](https://doi.org/10.5281/zenodo.24570796) and verify their SHA-256 checksums against `SHA256SUMS`, then run:
+Download the large binary LRAT archives from [Zenodo (doi:10.5281/zenodo.24570795)](https://doi.org/10.5281/zenodo.24570795) and verify their SHA-256 checksums against `SHA256SUMS`, then run:
 
 ```bash
 python3 verify_all.py --cake-lpr /path/to/cake_lpr --full --monolithic-dir /path/to/zenodo_tars_dir
@@ -72,7 +72,7 @@ python3 verify_all.py \
   --jobs 4
 ```
 
-### Zenodo Archive Contents ([doi:10.5281/zenodo.24570796](https://doi.org/10.5281/zenodo.24570796))
+### Zenodo Archive Contents ([doi:10.5281/zenodo.24570795](https://doi.org/10.5281/zenodo.24570795))
 
 | File | Size | SHA-256 | Contents |
 |---|---:|---|---|
@@ -159,7 +159,7 @@ If you use these proof certificates, periodic coloring witnesses, or verificatio
   month        = nov,
   version      = {1.1.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.24570796},
+  doi          = {10.5281/zenodo.24570795},
   url          = {https://github.com/hamiltoneyeinc/triangular-grid-packing-certs}
 }
 ```
