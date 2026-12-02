@@ -137,6 +137,7 @@ The optimized encoder [`src/triharness_synth_codex.py`](src/triharness_synth_cod
 
 ## Repository Layout
 
+- [`lean/`](lean/): Standalone pure Lean 4 (`v4.33.1`, `Init` + `Std` only — zero Mathlib, zero `sorry`, zero `native_decide`, standard axioms only; **30 audited theorems** in [`lean/AXIOM_AUDIT.txt`](lean/AXIOM_AUDIT.txt)) certifying `chi_23_tri_ge_15` (via kernel-checked RUP replay of `shot23_R5_v31.lrat` and finite coordinate-box counting), `chi_23_tri_le_21`, `chi_S2_tri_le_18`, and all eight finite-ball `S_2` witnesses (`1, 3, 6, 8, 9, 10, 11, 12` for radii `0..7`). Build with `cd lean && lake build && lake env lean AxiomAudit.lean`.
 - [`paper/`](paper/): Compiled preprint ([`main.pdf`](paper/main.pdf)), LaTeX source ([`main.tex`](paper/main.tex), [`references.bib`](paper/references.bib)), and reproducible build [`Makefile`](paper/Makefile).
 - [`verify_all.py`](verify_all.py): Fail-closed independent auditor supporting quick in-repo checks, strict `--full`, and `--replay-leaves` for all 164 `B9` + 37 `B7` leaves.
 - [`AUDIT.md`](AUDIT.md): Line-by-line trusted-base audit, tamper tests, and primary-source citation audit (OpenAlex, Semantic Scholar, Crossref).
@@ -156,7 +157,7 @@ If you use these proof certificates, periodic coloring witnesses, or verificatio
   title        = {Improved Machine-Checked Bounds for $(2,3)$-Packing and $2$-Quasi-Packing Colorings of the Infinite Triangular Grid},
   year         = {2026},
   month        = nov,
-  version      = {1.0.0},
+  version      = {1.1.0},
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.24570796},
   url          = {https://github.com/hamiltoneyeinc/triangular-grid-packing-certs}

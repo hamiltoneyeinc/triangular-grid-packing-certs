@@ -1,0 +1,32 @@
+import TriangularPackingCerts
+
+#print axioms TriangularPackingCerts.triDist_self
+#print axioms TriangularPackingCerts.triDist_symm
+#print axioms TriangularPackingCerts.triDist_eq_zero_iff
+#print axioms TriangularPackingCerts.triDist_triangle
+#print axioms TriangularPackingCerts.triDist_neighbors
+#print axioms TriangularPackingCerts.exists_coloring_ball_of_lattice
+#print axioms TriangularPackingCerts.mem_intRange
+#print axioms TriangularPackingCerts.mem_triBall
+#print axioms TriangularPackingCerts.periodic_lift_sound
+#print axioms TriangularPackingCerts.validBallColoring_satisfies_cnf
+#print axioms TriangularPackingCerts.ball_witness_sound
+#print axioms TriangularPackingCerts.chi_23_tri_le_21
+#print axioms TriangularPackingCerts.chi_S2_tri_le_18
+#print axioms TriangularPackingCerts.chi_S2_B0_le_1
+#print axioms TriangularPackingCerts.chi_S2_B1_le_3
+#print axioms TriangularPackingCerts.chi_S2_B2_le_6
+#print axioms TriangularPackingCerts.chi_S2_B3_le_8
+#print axioms TriangularPackingCerts.chi_S2_B4_le_9
+#print axioms TriangularPackingCerts.chi_S2_B5_le_10
+#print axioms TriangularPackingCerts.chi_S2_B6_le_11
+#print axioms TriangularPackingCerts.chi_S2_B7_le_12
+#print axioms TriangularPackingCerts.rup_sound
+#print axioms TriangularPackingCerts.hitting_encoding_sound
+#print axioms TriangularPackingCerts.valid_of_blocks
+#print axioms TriangularPackingCerts.hitting_encoding_forces_miss
+#print axioms TriangularPackingCerts.shot23_R5_cnf_unsat
+#print axioms TriangularPackingCerts.shot23_R5_cnf_sound
+#print axioms TriangularPackingCerts.shot23_R5_forces_miss
+#print axioms TriangularPackingCerts.shot23_R5_missed_translate
+#print axioms TriangularPackingCerts.chi_23_tri_ge_15

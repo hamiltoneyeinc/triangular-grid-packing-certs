@@ -18,3 +18,4 @@ paper/*.fls
 paper/*.log
 paper/*.out
 paper/*.synctex.gz
+lean/.lake/

@@ -69,4 +69,4 @@ The proof of $\chi^{2,3}_\rho(\mathcal{T}) \ge 15$ uses **no symmetry breaking**
 ## 6. Public Release Hygiene & Exploratory Benchmark Transparency
 
 - Exploratory benchmark caveats (locally frozen protocol, `torus_dn` empty-clause format-gate sensitivity shifting raw `36/38 vs 30/38` to normalized `36/38 vs 35/38`, and `cake_lpr` vacuity on `[1], [-1]`) are reported transparently in `benchmark/BENCHMARK_REPORT.md` and kept out of `paper/main.tex`.
-- Public text scan confirmed zero personal medical, patient, financial, clinic, or internal host paths in the repository.
+- Public text scan confirmed zero personal, private, credential, or internal host paths in the repository.
