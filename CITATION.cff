@@ -1,14 +1,16 @@
 cff-version: 1.2.0
 title: "Improved Machine-Checked Bounds for (2,3)-Packing and 2-Quasi-Packing Colorings of the Infinite Triangular Grid"
-message: "If you use these proof certificates, periodic coloring witnesses, Lean 4 theorems, or verification scripts, please cite this work."
-type: software
+message: "If you use these proof certificates, periodic coloring witnesses, Lean 4 theorems, or verification scripts, please cite this release (version DOI 10.5281/zenodo.25334749; evergreen Concept DOI 10.5281/zenodo.24570795). Dual-licensed: software/Lean/scripts under MIT (LICENSE); manuscript, proofs, witnesses, and Zenodo dataset under CC-BY-4.0 (LICENSE-CC-BY-4.0.txt)."
+type: dataset
 authors:
   - family-names: "Hamilton"
     given-names: "Christopher"
     email: "christopherhamiltonresearch@gmail.com"
     affiliation: "Independent Researcher"
     orcid: "https://orcid.org/0009-0007-5367-8615"
-license: MIT
+license:
+  - MIT
+  - CC-BY-4.0
 abstract: "An S-packing coloring assigns colors to the vertices of a graph so that any two vertices of color i lie at distance greater than s_i. We study two such problems on the infinite triangular grid T, whose classical packing chromatic number is infinite. For (2,3)-packing colorings, we tighten the known range 14 <= chi^{2,3}_rho(T) <= 24 on both sides, to 15 <= chi^{2,3}_rho(T) <= 21. The lower bound combines five tiles, a small formula refuted without symmetry breaking, and exact counting, and it already holds on a finite ball of radius 5403. The upper bound is an explicit periodic coloring. For 2-quasi-packing colorings, with S_2=(1,1,2,3,4,...), an explicit periodic coloring lowers the upper bound to chi_{S_2}(T) <= 18. The best earlier value was 25, reported without certificates. We also certify chi_{S_2}(T) >= 13 through 164 cases, and we determine the exact values 1,3,6,8,9,10,11,12 on the balls of radius 0 to 7. The verified checker cake_lpr accepts all 212 proof files. A Lean 4 package with 30 audited theorems proves both (2,3) bounds and every S_2 upper bound. The S_2 lower bounds beyond radius 4 also depend on a soundness proof for the encoding, written by hand. Han, Zheng and Zhang reported a stronger lower bound of 14, without a certificate."
 keywords:
   - packing coloring

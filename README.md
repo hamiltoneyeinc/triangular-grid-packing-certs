@@ -3,7 +3,7 @@
 **Author:** Christopher Hamilton (Independent Researcher, ORCID [0009-0007-5367-8615](https://orcid.org/0009-0007-5367-8615))  
 **Contact:** `christopherhamiltonresearch@gmail.com`  
 **Zenodo DOI (`v1.2.0`):** [`10.5281/zenodo.25334749`](https://doi.org/10.5281/zenodo.25334749) (Concept DOI: [`10.5281/zenodo.24570795`](https://doi.org/10.5281/zenodo.24570795); previous `v1.1.0`: [`10.5281/zenodo.24755030`](https://doi.org/10.5281/zenodo.24755030); `v1.0.0`: [`10.5281/zenodo.24570796`](https://doi.org/10.5281/zenodo.24570796))  
-**Preprint PDF (15 pages, v1.2.0):** [`paper/main.pdf`](paper/main.pdf) (SHA-256 `47d704ba62822552b7d301cde3bf3e71a6b46de33b635d57be319f18ad17ca62`; [LaTeX source](paper/main.tex), [bibliography](paper/references.bib), [figure script](paper/make_figures.py))  
+**Preprint PDF (15 pages, v1.2.0):** [`paper/main.pdf`](paper/main.pdf) (SHA-256 `2568f2c1b0a5d77e019d850e6600d4c84a64de4c5961d0fa4f7a954ed52a90a5`; [LaTeX source](paper/main.tex), [bibliography](paper/references.bib), [figure script](paper/make_figures.py))  
 **Trusted-Base & Literature Audit:** [`AUDIT.md`](AUDIT.md)
 
 ## Abstract
@@ -54,12 +54,19 @@ python3 paper/make_figures.py
 
 ### Zenodo Proof Archives (8.41 GB, Unchanged Across v1.0.0–v1.2.0)
 
+Download the four `.tar` proof archives together with the Zenodo release's top-level `SHA256SUMS` file from [Zenodo (`10.5281/zenodo.25334749` / Concept `10.5281/zenodo.24570795`)](https://doi.org/10.5281/zenodo.24570795), and verify the whole downloaded archives before running `--full` or `--replay-leaves`:
+
+```bash
+sha256sum -c --ignore-missing SHA256SUMS
+```
+
 | File | Size | SHA-256 Prefix | Contents |
 |---|---:|---|---|
 | `monolithic_blrat_proofs.tar` | 578.5 MB | `62db85eb...21830a` | `cert_B7_k11_pin6_tri.blrat` + `B3..B6` binary LRATs |
 | `b9_k12_leaves_b1.tar` | 3.833 GB | `d4dce457...a284a0` | `B9 k=12` C&C leaf binary LRATs (batch 1, `b1/leaf_*.blrat.gz`) |
 | `b9_k12_leaves_b2.tar` | 1.368 GB | `07621ab3...8a43ae` | `B9 k=12` C&C leaf binary LRATs (batch 2, `b2/leaf_*.blrat.gz`) |
 | `b7_k11_exact_leaves.tar` | 2.630 GB | `12deff27...11f299` | 37 `B7 k=11` C&C leaf binary LRATs |
+| `SHA256SUMS` (on Zenodo) | 465 B | — | Full 64-character SHA-256 digests for the whole Zenodo archive files |
 
 Full 64-character SHA-256 checksums for all in-repo, monolithic, and leaf proofs are recorded in [`proofs/MANIFEST.sha256`](proofs/MANIFEST.sha256), [`proofs/ZENODO_MONOLITHIC.sha256`](proofs/ZENODO_MONOLITHIC.sha256), [`proofs/b9_k12_pin7/b9_k12_164leaf_manifest.json`](proofs/b9_k12_pin7/b9_k12_164leaf_manifest.json), and [`proofs/finite_balls_s2/B7_k11_exact/manifest_B7_k11_exact.json`](proofs/finite_balls_s2/B7_k11_exact/manifest_B7_k11_exact.json).
 

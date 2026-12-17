@@ -171,7 +171,7 @@ $A_6$ & $\ball{3}$ & 37 & 6 & 13, 14 & $2/37$ \\
  & & & & All 14 colors & $177{,}445/177{,}156$ \\
 \bottomrule
 \end{tabular}
-\caption{The five tiles. Tile $A_t$ has diameter $t$, so a $t$-packing meets every translate at most once. The density cap is the largest total density of the listed colors. The sum exceeds $1$, so the tiles alone do not exclude a $14$-coloring.}
+\caption{The five tiles. Tile $A_t$ has diameter $t$, so a $t$-packing meets every translate at most once. The density cap is the sum of the single-color upper bounds for the listed colors. The total exceeds $1$, so the tiles alone do not exclude a $14$-coloring.}
 \label{tab:tiles}
 \end{table}
 
@@ -382,8 +382,8 @@ Leaves with a proof below 25\,kB & 42 & 4 \\
 Largest leaf proof & 909.5\,MB & 515.2\,MB \\
 Slowest leaf & 207.05\,s & 113.31\,s \\
 \addlinespace
-Solve time, sum over leaves & 3,076.9\,s & 1,237.65\,s \\
-Check time, sum over leaves & 389.94\,s & 179.09\,s \\
+Solve time, reported leaf total & 3,076.9\,s & 1,237.65\,s \\
+Check time, reported leaf total & 389.94\,s & 179.09\,s \\
 Binary LRAT, raw & 13.434\,GB & 6.947\,GB \\
 Binary LRAT, compressed & 5.201\,GB & 2.630\,GB \\
 \addlinespace
@@ -392,7 +392,7 @@ Cover proof & 71,060 bytes & 17,448 bytes \\
 Cover solve and check time & 0.019\,s and 0.036\,s & 0.008\,s and 0.020\,s \\
 \bottomrule
 \end{tabular}
-\caption{The two cube-and-conquer proofs. All times are wall times from the leaf manifests. The sums for $\ball{9}$ exclude two parent cubes that timed out and were split further.}
+\caption{The two cube-and-conquer proofs. All times are wall times from the leaf manifests; for $\ball{7}$, the reported manifest totals ($1{,}237.65$\,s and $179.09$\,s) differ by at most $0.02$\,s from sums of the rounded per-leaf entries ($1{,}237.64$\,s and $179.07$\,s). The totals for $\ball{9}$ exclude two parent cubes that timed out and were split further.}
 \label{tab:cnc}
 \end{table}
 
@@ -436,14 +436,14 @@ $r$ & $|\ball{r}|$ & $\chiQ(\ball{r})$ & Formula at $\chiQ - 1$ & Variables & Cl
 7 & 169 & 12 & Optimized, 37 leaves & 6,375 & 32,190 & 1,237.65 & 179.09 & 6,947,410,517 \\
 \bottomrule
 \end{tabular}
-\caption{Exact values on small balls and the proofs behind the lower bounds, from \texttt{finite\_balls\_summary.json}. Direct formulas need no soundness argument beyond the definition. Optimized formulas depend on Corollary~\ref{cor:unpinned}. The last row gives sums over leaves.}
+\caption{Exact values on small balls and the proofs behind the lower bounds, from \texttt{finite\_balls\_summary.json}. Direct formulas need no soundness argument beyond the definition. Optimized formulas depend on Corollary~\ref{cor:unpinned}. The last row gives reported manifest totals over the 37 leaves (rounded per-leaf entries sum to $1{,}237.64$\,s and $179.07$\,s).}
 \label{tab:balls}
 \end{table}
 
 \begin{figure}[!htbp]
 \centering
 \includegraphics[width=\textwidth]{figures/fig2_certificates.pdf}
-\caption{Cost of the certificates, on logarithmic scales. (a) Solve time and raw proof size of all $201$ leaves in Table~\ref{tab:cnc}. The group at the lower left contains the $42 + 4$ leaves whose proofs are below 25\,kB. (b) Raw proof size for the exact value at each radius. The labels give $\chiQ(\ball{r})$. The optimized formula makes the proof for $r = 5$ smaller than the direct proof for $r = 4$.}
+\caption{Cost of the certificates, on logarithmic scales. (a) Solve time and raw proof size of all $201$ leaves in Table~\ref{tab:cnc}. The group at the lower left contains the $42 + 4$ leaves whose proofs are below 25\,kB. (b) Raw proof size for the exact value at each radius; the radius-$7$ point plots the $37$ leaf proofs and excludes the $17{,}448$-byte cover proof. The labels give $\chiQ(\ball{r})$. The optimized formula makes the proof for $r = 5$ smaller than the direct proof for $r = 4$.}
 \label{fig:certificates}
 \end{figure}
 
